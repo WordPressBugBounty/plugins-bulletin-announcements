@@ -1,5 +1,5 @@
 // FEATURES
-import markdown from './features/markdown';
+// Markdown is rendered server-side since 3.17 (BULLETINWP_Markdown).
 import helpers from './util/helpers';
 
 const main = () => {
@@ -44,12 +44,31 @@ const main = () => {
       });
     }
 
+    // Top bulletins rendered in place at wp_body_open (3.17+) already sit above
+    // the header, so they stay put: moving them after load shifts the page.
+    // Sites that need the bar directly before the header element can opt back
+    // in with the `bulletinwp_move_above_header_bars` filter.
+    if (window.BULLETINWP['moveAboveHeaderBars']) {
+      $(`.${window.BULLETINWP['pluginSlug']}-bulletins.${window.BULLETINWP['pluginSlug']}-placement-top`)
+        .not(`#${window.BULLETINWP['pluginSlug']}-generator *`)
+        .each(function() {
+          const _this = $(this);
+
+          if (_this.data('header-banner-style') !== 'above-header') {
+            return;
+          }
+
+          const headerSelector = _this.data('fixed-header-selector') ? _this.data('fixed-header-selector') : 'header, .header, .nav';
+          const $header = $(headerSelector).first();
+
+          if ($header.length) {
+            $header.before(_this);
+          }
+        });
+    }
+
     const bulletinwpBulletins = $(`.${window.BULLETINWP['pluginSlug']}-bulletins`);
     if (bulletinwpBulletins.length) {
-      // FEATURES
-      // Markdown
-      markdown(bulletinwpBulletins);
-
       bulletinwpBulletins.each(function() {
         const _this = $(this);
         const domElement = _this.get(0);
@@ -91,6 +110,11 @@ const main = () => {
               const selectedElement = $(fixedHeaderSelector).first();
               const selectedElementDOM = selectedElement.get(0);
 
+              // The configured header selector may not exist on this page.
+              if (!selectedElementDOM) {
+                return;
+              }
+
               // Get position type of header selector -- determine if sticky or fixed
               const selectedElementDOMStylePosition = window.getComputedStyle(selectedElementDOM).position;
               if (selectedElementDOMStylePosition === 'sticky' || selectedElementDOMStylePosition === 'fixed') {
@@ -125,8 +149,8 @@ const main = () => {
               const selectedElement = $(fixedHeaderSelector).first();
               const selectedElementDOM = selectedElement.get(0);
 
-              // Only apply to `position: fixed` as `sticky` has kind off a placeholder height
-              if (window.getComputedStyle(selectedElementDOM).position === 'fixed') {
+              // Only apply to `position: fixed` (and only if the selector exists here) as `sticky` has kind off a placeholder height
+              if (selectedElementDOM && window.getComputedStyle(selectedElementDOM).position === 'fixed') {
                 const topMargin = selectedElement.outerHeight();
                 domElement.style.marginTop = topMargin + 'px';
               }

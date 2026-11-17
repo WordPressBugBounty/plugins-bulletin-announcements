@@ -61,7 +61,7 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-admin' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-admin-edit wrap' );
 ?>">
     <h1 class="wp-heading-inline"><?php 
-esc_html_e( 'Edit bulletin', 'bulletinwp' );
+esc_html_e( 'Edit bulletin', 'bulletin-announcements' );
 ?></h1>
 
     <hr class="wp-header-end">

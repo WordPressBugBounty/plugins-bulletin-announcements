@@ -26,7 +26,7 @@ echo esc_url( $images_dir . '/tab-icon/message.svg' );
 
     <div class="tab-heading">
       <?php 
-esc_html_e( 'Message', 'bulletinwp' );
+esc_html_e( 'Message', 'bulletin-announcements' );
 ?>
     </div>
   </div>
@@ -34,13 +34,13 @@ esc_html_e( 'Message', 'bulletinwp' );
   <div class="flex items-end justify-between">
     <div class="heading">
       <?php 
-esc_html_e( 'Message', 'bulletinwp' );
+esc_html_e( 'Message', 'bulletin-announcements' );
 ?>
     </div>
 
     <div class="text-right modal-button-wrapper relative" data-overlay=".modal-overlay" data-id-modal="#support-markdown-modal">
       <a class="modal-button cursor-pointer"><?php 
-esc_html_e( 'supports markdown, emojis & links', 'bulletinwp' );
+esc_html_e( 'supports markdown, emojis & links', 'bulletin-announcements' );
 ?></a>
 
       <div id="support-markdown-modal" class="modal opacity-0 pointer-events-none relative">
@@ -54,12 +54,12 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-support-markdown box-container' );
           <div class="flex my-4 border-b-2">
             <div class="w-1/2 px-4">
               <div class="heading"><?php 
-esc_html_e( 'Enter this', 'bulletinwp' );
+esc_html_e( 'Enter this', 'bulletin-announcements' );
 ?></div>
             </div>
             <div class="w-1/2 px-4">
               <div class="heading"><?php 
-esc_html_e( 'To see this', 'bulletinwp' );
+esc_html_e( 'To see this', 'bulletin-announcements' );
 ?></div>
             </div>
           </div>
@@ -68,7 +68,7 @@ esc_html_e( 'To see this', 'bulletinwp' );
             <div class="w-1/2 px-4">
               <p class="font-couriernew">
                 **<?php 
-esc_html_e( 'This is bold', 'bulletinwp' );
+esc_html_e( 'This is bold', 'bulletin-announcements' );
 ?>**
               </p>
             </div>
@@ -77,7 +77,7 @@ esc_html_e( 'This is bold', 'bulletinwp' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-markdown-items' );
 ?>">
                 **<?php 
-esc_html_e( 'This is bold', 'bulletinwp' );
+esc_html_e( 'This is bold', 'bulletin-announcements' );
 ?>**
               </div>
             </div>
@@ -87,7 +87,7 @@ esc_html_e( 'This is bold', 'bulletinwp' );
             <div class="w-1/2 px-4">
               <p class="font-couriernew">
                   *<?php 
-esc_html_e( 'This is italic', 'bulletinwp' );
+esc_html_e( 'This is italic', 'bulletin-announcements' );
 ?>*
               </p>
             </div>
@@ -96,7 +96,7 @@ esc_html_e( 'This is italic', 'bulletinwp' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-markdown-items' );
 ?>">
                   *<?php 
-esc_html_e( 'This is italic', 'bulletinwp' );
+esc_html_e( 'This is italic', 'bulletin-announcements' );
 ?>*
               </div>
             </div>
@@ -106,7 +106,7 @@ esc_html_e( 'This is italic', 'bulletinwp' );
             <div class="w-1/2 px-4">
               <p class="font-couriernew">
                   [<?php 
-esc_html_e( 'link text', 'bulletinwp' );
+esc_html_e( 'link text', 'bulletin-announcements' );
 ?>](https://google.com)
               </p>
             </div>
@@ -115,7 +115,7 @@ esc_html_e( 'link text', 'bulletinwp' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-markdown-items' );
 ?>">
                 [<?php 
-esc_html_e( 'link text', 'bulletinwp' );
+esc_html_e( 'link text', 'bulletin-announcements' );
 ?>](https://google.com)
               </div>
             </div>
@@ -128,9 +128,9 @@ esc_html_e( 'link text', 'bulletinwp' );
 echo esc_html( htmlspecialchars( '<a href="https://google.com" target="_blank">' ) );
 ?>
                 <?php 
-esc_html_e( 'link text', 'bulletinwp' );
+esc_html_e( 'link text', 'bulletin-announcements' );
 ?> (<?php 
-esc_html_e( 'open in new tab', 'bulletinwp' );
+esc_html_e( 'open in new tab', 'bulletin-announcements' );
 ?>)
                 <?php 
 echo esc_html( htmlspecialchars( '</a>' ) );
@@ -142,9 +142,9 @@ echo esc_html( htmlspecialchars( '</a>' ) );
                 <p>
                   <a href="https://google.com" target="_blank">
                     <?php 
-esc_html_e( 'link text', 'bulletinwp' );
+esc_html_e( 'link text', 'bulletin-announcements' );
 ?> (<?php 
-esc_html_e( 'open in new tab', 'bulletinwp' );
+esc_html_e( 'open in new tab', 'bulletin-announcements' );
 ?>)
                   </a>
                 </p>
@@ -156,9 +156,9 @@ esc_html_e( 'open in new tab', 'bulletinwp' );
             <div class="w-1/2 px-4">
               <p class="font-couriernew">
                 <?php 
-esc_html_e( 'paste codes', 'bulletinwp' );
+esc_html_e( 'paste codes', 'bulletin-announcements' );
 ?> `<?php 
-esc_html_e( 'with backticks', 'bulletinwp' );
+esc_html_e( 'with backticks', 'bulletin-announcements' );
 ?>`
               </p>
             </div>
@@ -167,9 +167,9 @@ esc_html_e( 'with backticks', 'bulletinwp' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-markdown-item' );
 ?>">
                 <?php 
-esc_html_e( 'paste codes', 'bulletinwp' );
+esc_html_e( 'paste codes', 'bulletin-announcements' );
 ?> `<?php 
-esc_html_e( 'with backticks', 'bulletinwp' );
+esc_html_e( 'with backticks', 'bulletin-announcements' );
 ?>`
               </div>
             </div>
@@ -181,7 +181,7 @@ esc_html_e( 'with backticks', 'bulletinwp' );
               <div class="text-left">
                 <a href="https://gist.github.com/rxaviers/7360908" target="_blank">
                   <?php 
-esc_html_e( 'view full list of emoji commands', 'bulletinwp' );
+esc_html_e( 'view full list of emoji commands', 'bulletin-announcements' );
 ?>
                 </a>
               </div>
@@ -200,14 +200,14 @@ if ( bulletinwp_fs()->is__premium_only() && BULLETINWP::instance()->pro->maybe_e
               <div class="w-1/2 px-4">
                 <p class="font-couriernew">
                   [<?php 
-    esc_html_e( 'link text', 'bulletinwp' );
+    esc_html_e( 'link text', 'bulletin-announcements' );
     ?>](#easy-popup-ID)
                 </p>
               </div>
               <div class="w-1/2 px-4">
                 <div>
                   <p><?php 
-    esc_html_e( 'triggers Easy Popup by ID', 'bulletinwp' );
+    esc_html_e( 'triggers Easy Popup by ID', 'bulletin-announcements' );
     ?></p>
                 </div>
               </div>
@@ -229,7 +229,7 @@ if ( bulletinwp_fs()->is__premium_only() && BULLETINWP::instance()->pro->maybe_e
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-content' );
 ?>">
         <?php 
-esc_html_e( 'Tablet and up', 'bulletinwp' );
+esc_html_e( 'Tablet and up', 'bulletin-announcements' );
 ?> <span class="text-red-200">*</span>
       </label>
       <textarea id="<?php 
@@ -250,7 +250,7 @@ echo esc_textarea( $content );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-mobile-content' );
 ?>">
         <?php 
-esc_html_e( 'Mobile only (optional)', 'bulletinwp' );
+esc_html_e( 'Mobile only (optional)', 'bulletin-announcements' );
 ?>
       </label>
       <textarea id="<?php 
@@ -269,7 +269,7 @@ echo esc_textarea( $mobile_content );
   <div class="mt-8">
     <div class="heading flex items-center">
       <?php 
-esc_html_e( 'Add multiple messages', 'bulletinwp' );
+esc_html_e( 'Add multiple messages', 'bulletin-announcements' );
 ?>
       <?php 
 ?>
@@ -284,10 +284,10 @@ esc_html_e( 'Add multiple messages', 'bulletinwp' );
 echo esc_attr( ( bulletinwp_fs()->is__premium_only() ? '' : 'pro-disabled' ) );
 ?>"
           data-checked-label="<?php 
-echo esc_attr( esc_html__( 'Yes', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'Yes', 'bulletin-announcements' ) );
 ?>"
           data-unchecked-label="<?php 
-echo esc_attr( esc_html__( 'No', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'No', 'bulletin-announcements' ) );
 ?>"
           data-hide-show-elements="<?php 
 echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-messages-element, #' . BULLETINWP_PLUGIN_SLUG . '-rotation-style-element' );
@@ -297,7 +297,7 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-messages-element, #' . BULLETINW
 checked( $is_multiple_messages );
 ?> />
         <span class="label"><?php 
-echo esc_html( ( $is_multiple_messages ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'No', 'bulletinwp' ) ) );
+echo esc_html( ( $is_multiple_messages ? esc_html__( 'Yes', 'bulletin-announcements' ) : esc_html__( 'No', 'bulletin-announcements' ) ) );
 ?></span>
       </div>
 
@@ -308,7 +308,7 @@ echo esc_html( ( $is_multiple_messages ? esc_html__( 'Yes', 'bulletinwp' ) : esc
   <div class="mt-8">
       <div class="heading flex items-center">
         <?php 
-esc_html_e( 'Add button', 'bulletinwp' );
+esc_html_e( 'Add button', 'bulletin-announcements' );
 ?>
         <?php 
 ?>
@@ -323,10 +323,10 @@ esc_html_e( 'Add button', 'bulletinwp' );
 echo esc_attr( ( bulletinwp_fs()->is__premium_only() ? '' : 'pro-disabled' ) );
 ?>"
           data-checked-label="<?php 
-esc_html_e( 'Yes', 'bulletinwp' );
+esc_html_e( 'Yes', 'bulletin-announcements' );
 ?>"
           data-unchecked-label="<?php 
-esc_html_e( 'No', 'bulletinwp' );
+esc_html_e( 'No', 'bulletin-announcements' );
 ?>"
           data-hide-show-elements="<?php 
 echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-button-elements' );
@@ -336,7 +336,7 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-button-elements' );
 checked( $add_button );
 ?> />
       <span class="label"><?php 
-echo esc_html( ( $add_button ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'No', 'bulletinwp' ) ) );
+echo esc_html( ( $add_button ? esc_html__( 'Yes', 'bulletin-announcements' ) : esc_html__( 'No', 'bulletin-announcements' ) ) );
 ?></span>
       </div>
 
@@ -348,7 +348,7 @@ echo esc_html( ( $add_button ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( '
   <div class="mt-8">
       <div class="heading flex items-center">
       <?php 
-esc_html_e( 'Allow user to dismiss bulletin?', 'bulletinwp' );
+esc_html_e( 'Allow user to dismiss bulletin?', 'bulletin-announcements' );
 ?>
 
       <?php 
@@ -364,10 +364,10 @@ esc_html_e( 'Allow user to dismiss bulletin?', 'bulletinwp' );
 echo esc_attr( ( bulletinwp_fs()->is__premium_only() ? '' : 'pro-disabled' ) );
 ?>"
           data-checked-label="<?php 
-esc_html_e( 'Yes', 'bulletinwp' );
+esc_html_e( 'Yes', 'bulletin-announcements' );
 ?>"
           data-unchecked-label="<?php 
-esc_html_e( 'No', 'bulletinwp' );
+esc_html_e( 'No', 'bulletin-announcements' );
 ?>"
 
           data-hide-show-elements="<?php 
@@ -378,7 +378,7 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-cookie-expiry-element' );
 checked( $is_dismissable );
 ?> />
       <span class="label"><?php 
-echo esc_html( ( $is_dismissable ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'No', 'bulletinwp' ) ) );
+echo esc_html( ( $is_dismissable ? esc_html__( 'Yes', 'bulletin-announcements' ) : esc_html__( 'No', 'bulletin-announcements' ) ) );
 ?></span>
       </div>
 

@@ -1,0 +1,1579 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bulletin-announcements/\n"
+"POT-Creation-Date: 2026-11-12T06:48:02+00:00\n"
+"PO-Revision-Date: 2021-02-07 10:33+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.4.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html;esc_html__;esc_html_e\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: modules\n"
+"X-Poedit-SearchPathExcluded-1: languages\n"
+"X-Poedit-SearchPathExcluded-2: customizer\n"
+"X-Poedit-SearchPathExcluded-3: vendor\n"
+"X-Poedit-SearchPathExcluded-4: node_modules\n"
+"X-Poedit-SearchPathExcluded-5: lib\n"
+"X-Poedit-SearchPathExcluded-6: classes\n"
+"X-Poedit-SearchPathExcluded-7: core\n"
+"X-Poedit-SearchPathExcluded-8: admin/build\n"
+"X-Poedit-SearchPathExcluded-9: admin/node_modules\n"
+"X-Poedit-SearchPathExcluded-10: admin/assets\n"
+"X-Poedit-SearchPathExcluded-11: frontend/build\n"
+"X-Poedit-SearchPathExcluded-12: frontend/node_modules\n"
+"X-Poedit-SearchPathExcluded-13: frontend/assets\n"
+"X-Poedit-SearchPathExcluded-14: .\n"
+
+#. Plugin Name of the plugin
+#: bulletinwp.php
+msgid "Bulletin Announcements"
+msgstr "Bulletin Announcements"
+
+#. Plugin URI of the plugin
+#: bulletinwp.php
+msgid "https://rocksolidplugins.com/plugins/bulletin/"
+msgstr "https://rocksolidplugins.com/plugins/bulletin/"
+
+#. Description of the plugin
+#: bulletinwp.php
+msgid ""
+"Publish a slick announcement banner notice across your website or Woocommerce"
+" shop. Extend with icons, countdowns, placement rules and more!"
+msgstr ""
+"Publica un elegante banner de anuncio en tu web o tienda WooCommerce. "
+"¡Amplíalo con iconos, cuentas atrás, reglas de ubicación y mucho más!"
+
+#. Author of the plugin
+#: bulletinwp.php classes/class-bulletinwp-bulletins-table.php:15
+#: classes/class-bulletinwp-customizer.php:179
+msgid "Bulletin"
+msgstr "Bulletin"
+
+#. Author URI of the plugin
+#: bulletinwp.php
+msgid "https://rocksolidplugins.com/"
+msgstr "https://rocksolidplugins.com/"
+
+#: admin/views/common/bulletin-form.php:33
+msgid "Publish Bulletin"
+msgstr "Publicar Boletín"
+
+#: admin/views/common/bulletin-form.php:33
+#: classes/class-bulletinwp-admin.php:81
+msgid "Save Bulletin"
+msgstr "Guardar Boletín"
+
+#: admin/views/common/bulletin-form.php:34
+msgid "Publishing"
+msgstr "Publicando"
+
+#: admin/views/common/bulletin-form.php:34
+#: classes/class-bulletinwp-admin.php:82
+msgid "Saving"
+msgstr "Guardando"
+
+#: admin/views/common/bulletin-form.php:40
+#: classes/class-bulletinwp-bulletins-table.php:98
+msgid "Title"
+msgstr "Título"
+
+#: admin/views/common/bulletin-form.php:41
+msgid "(only visible for you)"
+msgstr "(solo visible para ti)"
+
+#: admin/views/common/bulletin-form.php:49
+msgid "Add title"
+msgstr "Añadir Titulo"
+
+#: admin/views/common/bulletin-form.php:58
+msgid "Choose bulletin type"
+msgstr "Elegir tipo de boletín"
+
+#: admin/views/common/bulletin-form.php:72
+msgid "Header"
+msgstr "Cabecera"
+
+#: admin/views/common/bulletin-form.php:97
+#: classes/class-bulletinwp-customizer.php:100
+msgid "Floating at bottom"
+msgstr "Flotando en la parte inferior"
+
+#: admin/views/common/bulletin-form.php:122
+#: classes/class-bulletinwp-customizer.php:101
+msgid "Sticky footer"
+msgstr "Pie de página fijo"
+
+#: admin/views/common/bulletin-form.php:149
+#: classes/class-bulletinwp-customizer.php:106
+msgid "Corner"
+msgstr "Esquina"
+
+#: admin/views/common/bulletin-form.php:174
+msgid "NOTE"
+msgstr "NOTA"
+
+#: admin/views/common/bulletin-form.php:174
+msgid "if this site uses a fixed header, "
+msgstr "si este sitio utiliza un encabezado fijo, "
+
+#: admin/views/common/bulletin-form.php:175
+msgid "please add the html tag in settings"
+msgstr "por favor añada la etiqueta html en ajustes"
+
+#: admin/views/common/bulletin-form.php:186
+#: admin/views/common/tabs/message.php:106
+#: admin/views/common/tabs/message.php:112
+#: classes/class-bulletinwp-customizer.php:187
+msgid "Message"
+msgstr "Mensaje"
+
+#: admin/views/common/bulletin-form.php:189
+msgid "What you want to say"
+msgstr "Lo que quieres decir"
+
+#: admin/views/common/bulletin-form.php:196
+msgid "Display Options"
+msgstr "Opciones de visualización"
+
+#: admin/views/common/bulletin-form.php:199
+msgid "How you want it to display"
+msgstr "Cómo quieres que se muestre"
+
+#: admin/views/common/bulletin-form.php:206
+#: admin/views/common/tabs/design.php:96
+msgid "Design"
+msgstr "Diseño"
+
+#: admin/views/common/bulletin-form.php:209
+msgid "Customize your bulletin"
+msgstr "Personaliza tu boletín"
+
+#: admin/views/common/bulletin-form.php:216
+#: admin/views/common/tabs/placement.php:35
+msgid "Placement"
+msgstr "Colocación"
+
+#: admin/views/common/bulletin-form.php:219
+msgid "Where you want to show it"
+msgstr "Dónde quieres mostrarlo"
+
+#: admin/views/common/bulletin-form.php:226
+#: admin/views/common/tabs/expiry.php:43
+#: classes/class-bulletinwp-bulletins-table.php:111
+msgid "Expiry"
+msgstr "Caducidad"
+
+#: admin/views/common/bulletin-form.php:229
+msgid "Set expiry and countdown"
+msgstr "Establecer caducidad y cuenta regresiva"
+
+#: admin/views/common/bulletin-form.php:236
+#: admin/views/common/tabs/advanced.php:28
+msgid "Advanced"
+msgstr "Avanzado"
+
+#: admin/views/common/bulletin-form.php:239
+msgid "Add custom CSS & more"
+msgstr "Añadir CSS personalizado y más"
+
+#: admin/views/common/bulletin-form.php:247
+#: admin/views/common/tabs/wp-network.php:24
+msgid "WP Network"
+msgstr "Red de WP"
+
+#: admin/views/common/bulletin-form.php:250
+msgid "Configure bulletins on networks"
+msgstr "Configurar boletines en redes"
+
+#: admin/views/common/bulletin-form.php:281
+#: classes/class-bulletinwp-admin.php:85
+#: classes/class-bulletinwp-bulletins-table.php:466
+msgid "View"
+msgstr "Ver"
+
+#: admin/views/common/bulletin-form.php:281
+#: classes/class-bulletinwp-admin.php:80
+#: classes/class-bulletinwp-bulletins-table.php:466
+msgid "Preview"
+msgstr "Vista previa"
+
+#: admin/views/common/bulletin-form.php:288
+#: admin/views/common/bulletin-form.php:292
+#: classes/class-bulletinwp-bulletins-table.php:253
+#: classes/class-bulletinwp-bulletins-table.php:259
+msgid "Active"
+msgstr "Activo"
+
+#: admin/views/common/bulletin-form.php:289
+#: admin/views/common/bulletin-form.php:292
+#: classes/class-bulletinwp-admin.php:77
+#: classes/class-bulletinwp-bulletins-table.php:254
+#: classes/class-bulletinwp-bulletins-table.php:259
+#: classes/class-bulletinwp-bulletins-table.php:460
+msgid "Inactive"
+msgstr "Inactivo"
+
+#: admin/views/common/bulletin-form.php:299
+msgid "Schedule"
+msgstr "Programar"
+
+#: admin/views/common/bulletin-form.php:302
+#: admin/views/common/bulletin-form.php:307
+#: admin/views/common/tabs/design.php:343
+#: admin/views/common/tabs/design.php:348 admin/views/common/tabs/expiry.php:59
+#: admin/views/common/tabs/expiry.php:64 admin/views/common/tabs/expiry.php:91
+#: admin/views/common/tabs/expiry.php:96 admin/views/common/tabs/expiry.php:144
+#: admin/views/common/tabs/expiry.php:152
+#: admin/views/common/tabs/expiry.php:275
+#: admin/views/common/tabs/expiry.php:282
+#: admin/views/common/tabs/message.php:279
+#: admin/views/common/tabs/message.php:284
+#: admin/views/common/tabs/message.php:380
+#: admin/views/common/tabs/message.php:384
+#: admin/views/common/tabs/message.php:490
+#: admin/views/common/tabs/message.php:495
+#: admin/views/common/tabs/message.php:811
+#: admin/views/common/tabs/message.php:817
+#: admin/views/common/tabs/wp-network.php:40
+#: admin/views/common/tabs/wp-network.php:44 admin/views/pages/settings.php:84
+#: admin/views/pages/settings.php:88 admin/views/pages/settings.php:174
+#: admin/views/pages/settings.php:178
+msgid "Yes"
+msgstr "Sí"
+
+#: admin/views/common/bulletin-form.php:303
+#: admin/views/common/bulletin-form.php:307
+#: admin/views/common/tabs/design.php:344
+#: admin/views/common/tabs/design.php:348 admin/views/common/tabs/expiry.php:60
+#: admin/views/common/tabs/expiry.php:64 admin/views/common/tabs/expiry.php:92
+#: admin/views/common/tabs/expiry.php:96 admin/views/common/tabs/expiry.php:145
+#: admin/views/common/tabs/expiry.php:152
+#: admin/views/common/tabs/expiry.php:276
+#: admin/views/common/tabs/expiry.php:282
+#: admin/views/common/tabs/message.php:280
+#: admin/views/common/tabs/message.php:284
+#: admin/views/common/tabs/message.php:381
+#: admin/views/common/tabs/message.php:384
+#: admin/views/common/tabs/message.php:491
+#: admin/views/common/tabs/message.php:495
+#: admin/views/common/tabs/message.php:812
+#: admin/views/common/tabs/message.php:817
+#: admin/views/common/tabs/wp-network.php:41
+#: admin/views/common/tabs/wp-network.php:44 admin/views/pages/settings.php:85
+#: admin/views/pages/settings.php:88 admin/views/pages/settings.php:175
+#: admin/views/pages/settings.php:178
+msgid "No"
+msgstr "No"
+
+#: admin/views/common/bulletin-form.php:312
+msgid "Publish from"
+msgstr "Publicar desde"
+
+#: admin/views/common/constants/icon-options.php:6
+#: admin/views/common/constants/icon-options.php:151
+#: admin/views/common/constants/icon-options.php:157
+msgid "Announcement"
+msgstr "Anuncio"
+
+#: admin/views/common/constants/icon-options.php:12
+#: admin/views/common/constants/icon-options.php:163
+#: admin/views/common/constants/icon-options.php:169
+msgid "Book"
+msgstr "Libro"
+
+#: admin/views/common/constants/icon-options.php:18
+#: admin/views/common/constants/icon-options.php:175
+#: admin/views/common/constants/icon-options.php:181
+msgid "Briefcase"
+msgstr "Maletín"
+
+#: admin/views/common/constants/icon-options.php:24
+#: admin/views/common/constants/icon-options.php:187
+#: admin/views/common/constants/icon-options.php:193
+msgid "Calendar"
+msgstr "Calendario"
+
+#: admin/views/common/constants/icon-options.php:30
+#: admin/views/common/constants/icon-options.php:199
+#: admin/views/common/constants/icon-options.php:205
+msgid "Chat"
+msgstr "Chat"
+
+#: admin/views/common/constants/icon-options.php:36
+#: admin/views/common/constants/icon-options.php:211
+#: admin/views/common/constants/icon-options.php:217
+msgid "Check circle"
+msgstr "Círculo de verificación"
+
+#: admin/views/common/constants/icon-options.php:42
+#: admin/views/common/constants/icon-options.php:223
+#: admin/views/common/constants/icon-options.php:229
+msgid "Clip"
+msgstr "Pinza"
+
+#: admin/views/common/constants/icon-options.php:48
+#: admin/views/common/constants/icon-options.php:235
+#: admin/views/common/constants/icon-options.php:241
+msgid "Clock"
+msgstr "Reloj"
+
+#: admin/views/common/constants/icon-options.php:54
+msgid "Cookie black"
+msgstr "Cookie negro"
+
+#: admin/views/common/constants/icon-options.php:60
+#: admin/views/common/constants/icon-options.php:259
+#: admin/views/common/constants/icon-options.php:265
+msgid "Emotion happy"
+msgstr "Emoción feliz"
+
+#: admin/views/common/constants/icon-options.php:66
+msgid "Emotion sad"
+msgstr "Emoción triste"
+
+#: admin/views/common/constants/icon-options.php:72
+msgid "Exclamation"
+msgstr "Exclamación"
+
+#: admin/views/common/constants/icon-options.php:78
+#: admin/views/common/constants/icon-options.php:271
+#: admin/views/common/constants/icon-options.php:277
+msgid "Heart"
+msgstr "Corazón"
+
+#: admin/views/common/constants/icon-options.php:84
+msgid "Help"
+msgstr "Ayuda"
+
+#: admin/views/common/constants/icon-options.php:90
+msgid "Information"
+msgstr "Información"
+
+#: admin/views/common/constants/icon-options.php:96
+#: admin/views/common/constants/icon-options.php:295
+#: admin/views/common/constants/icon-options.php:301
+msgid "Key"
+msgstr "Llave"
+
+#: admin/views/common/constants/icon-options.php:102
+#: admin/views/common/constants/icon-options.php:307
+#: admin/views/common/constants/icon-options.php:313
+msgid "Location"
+msgstr "Ubicación"
+
+#: admin/views/common/constants/icon-options.php:108
+#: admin/views/common/constants/icon-options.php:319
+#: admin/views/common/constants/icon-options.php:325
+msgid "Moon"
+msgstr "Luna"
+
+#: admin/views/common/constants/icon-options.php:114
+#: admin/views/common/constants/icon-options.php:331
+#: admin/views/common/constants/icon-options.php:337
+msgid "Music"
+msgstr "Música"
+
+#: admin/views/common/constants/icon-options.php:120
+#: admin/views/common/constants/icon-options.php:343
+#: admin/views/common/constants/icon-options.php:349
+msgid "Notification"
+msgstr "Notificación"
+
+#: admin/views/common/constants/icon-options.php:126
+#: admin/views/common/constants/icon-options.php:367
+#: admin/views/common/constants/icon-options.php:373
+msgid "Rocket"
+msgstr "Cohete"
+
+#: admin/views/common/constants/icon-options.php:132
+#: admin/views/common/constants/icon-options.php:391
+#: admin/views/common/constants/icon-options.php:397
+msgid "Star"
+msgstr "Estrella"
+
+#: admin/views/common/constants/icon-options.php:138
+msgid "Thumb up"
+msgstr "Pulgar arriba"
+
+#: admin/views/common/constants/icon-options.php:144
+#: admin/views/common/constants/icon-options.php:415
+#: admin/views/common/constants/icon-options.php:421
+msgid "Trophy"
+msgstr "Trofeo"
+
+#: admin/views/common/constants/icon-options.php:247
+#: admin/views/common/constants/icon-options.php:253
+msgid "Cookie"
+msgstr "Cookie"
+
+#: admin/views/common/constants/icon-options.php:283
+#: admin/views/common/constants/icon-options.php:289
+msgid "Info"
+msgstr "Información"
+
+#: admin/views/common/constants/icon-options.php:355
+#: admin/views/common/constants/icon-options.php:361
+msgid "Question"
+msgstr "Pregunta"
+
+#: admin/views/common/constants/icon-options.php:379
+#: admin/views/common/constants/icon-options.php:385
+msgid "Sad"
+msgstr "Triste"
+
+#: admin/views/common/constants/icon-options.php:403
+#: admin/views/common/constants/icon-options.php:409
+msgid "Thumbs Up"
+msgstr "Pulgar arriba"
+
+#: admin/views/common/right-panel.php:9
+msgid "View plugin docs & FAQs"
+msgstr "Ver documentos y preguntas frecuentes del plugin"
+
+#: admin/views/common/right-panel.php:14
+msgid "Suggest a feature for our future development"
+msgstr "Sugiere una característica para nuestro desarrollo futuro"
+
+#: admin/views/common/right-panel.php:19
+msgid "Like this plugin? Please give us a 5 star review!"
+msgstr "¿Te gusta este plugin? ¡Por favor, danos una reseña de 5 estrellas!"
+
+#: admin/views/common/right-panel.php:28
+msgid "Explore more from Bulletin"
+msgstr "Explora más sobre Bulletin"
+
+#: admin/views/common/tabs/advanced.php:34
+msgid "Additional CSS to render with this bulletin"
+msgstr "CSS adicional para renderizar con este boletín"
+
+#: admin/views/common/tabs/design.php:102
+#: classes/class-bulletinwp-customizer.php:202
+msgid "Colors"
+msgstr "Colores"
+
+#: admin/views/common/tabs/design.php:109
+#: admin/views/common/tabs/expiry.php:106 admin/views/pages/settings.php:37
+#: classes/class-bulletinwp-customizer.php:203
+msgid "Background color"
+msgstr "Color de fondo"
+
+#: admin/views/common/tabs/design.php:121
+#: admin/views/common/tabs/expiry.php:118 admin/views/pages/settings.php:49
+#: classes/class-bulletinwp-customizer.php:209
+msgid "Font color"
+msgstr "Color de fuente"
+
+#: admin/views/common/tabs/design.php:136
+msgid "Font Size"
+msgstr "Tamaño de fuente"
+
+#: admin/views/common/tabs/design.php:137
+msgid "(in px, leave blank for default font-size)"
+msgstr "(en píxeles, dejar en blanco para el tamaño de fuente predeterminado)"
+
+#: admin/views/common/tabs/design.php:144
+#: classes/class-bulletinwp-customizer.php:258
+msgid "Desktop"
+msgstr "Escritorio"
+
+#: admin/views/common/tabs/design.php:155
+#: classes/class-bulletinwp-customizer.php:265
+msgid "Mobile"
+msgstr "Móvil"
+
+#: admin/views/common/tabs/design.php:170
+msgid "Text Vertical Padding"
+msgstr "Relleno Vertical del Texto"
+
+#: admin/views/common/tabs/design.php:171
+msgid "(in px, leave blank for default vertical padding)"
+msgstr "(en píxeles, dejar en blanco para el relleno vertical predeterminado)"
+
+#: admin/views/common/tabs/design.php:192
+msgid "Add icon"
+msgstr "Añadir icono"
+
+#: admin/views/common/tabs/design.php:214
+#: admin/views/common/tabs/message.php:64
+msgid "None"
+msgstr "Ninguno"
+
+#: admin/views/common/tabs/design.php:228
+msgid "Original set"
+msgstr "Conjunto original"
+
+#: admin/views/common/tabs/design.php:242
+msgid "Solid set"
+msgstr "Conjunto sólido"
+
+#: admin/views/common/tabs/design.php:256
+msgid "Outline set"
+msgstr "Conjunto de contorno"
+
+#: admin/views/common/tabs/design.php:270
+msgid "Upload my own"
+msgstr "Subir el mío propio"
+
+#: admin/views/common/tabs/design.php:281
+msgid "Select icon from set"
+msgstr "Seleccionar icono del conjunto"
+
+#: admin/views/common/tabs/design.php:286
+msgid "Select icons"
+msgstr "Seleccionar iconos"
+
+#: admin/views/common/tabs/design.php:305
+msgid "Upload icon"
+msgstr "Subir icono"
+
+#: admin/views/common/tabs/design.php:310
+#: admin/views/common/tabs/design.php:363
+msgid "Upload"
+msgstr "Subir"
+
+#: admin/views/common/tabs/design.php:331
+msgid "Add image"
+msgstr "Agregar imagen"
+
+#: admin/views/common/tabs/design.php:357
+msgid "Upload image"
+msgstr "Subir imagen"
+
+#: admin/views/common/tabs/design.php:380
+msgid "Image alignment"
+msgstr "Alineación de la imagen"
+
+#: admin/views/common/tabs/design.php:393
+#: admin/views/common/tabs/display.php:236
+#: classes/class-bulletinwp-customizer.php:251
+msgid "Left"
+msgstr "Izquierda"
+
+#: admin/views/common/tabs/design.php:406
+#: admin/views/common/tabs/display.php:249
+#: classes/class-bulletinwp-customizer.php:252
+msgid "Right"
+msgstr "Derecha"
+
+#: admin/views/common/tabs/design.php:418
+msgid "Max width"
+msgstr "Ancho máximo"
+
+#: admin/views/common/tabs/design.php:419
+msgid "(in px, leave blank for max-width of 225px)"
+msgstr "(en píxeles, dejar en blanco para un ancho máximo de 225 píxeles)"
+
+#: admin/views/common/tabs/design.php:435
+msgid "Fonts"
+msgstr "Fuentes"
+
+#: admin/views/common/tabs/design.php:456
+msgid "Inherit from site"
+msgstr "Heredar del sitio"
+
+#: admin/views/common/tabs/design.php:470
+msgid "Google fonts"
+msgstr "Fuentes de Google"
+
+#: admin/views/common/tabs/design.php:485
+msgid "Select Google Fonts"
+msgstr "Seleccionar fuentes de Google"
+
+#: admin/views/common/tabs/design.php:509
+msgid "This is how the content font is going to look!"
+msgstr "¡Así es como se verá la fuente del contenido!"
+
+#: admin/views/common/tabs/design.php:510
+msgid "هذه هي الطريقة التي سيبدو بها خط المحتوى!"
+msgstr "هذه هي الطريقة التي سيبدو بها خط المحتوى!"
+
+#: admin/views/common/tabs/design.php:511
+msgid "כך גופן התוכן הולך להיראות!"
+msgstr "כך גופן התוכן הולך להיראות!"
+
+#: admin/views/common/tabs/display.php:33
+msgid "Display options"
+msgstr "Opciones de visualización"
+
+#: admin/views/common/tabs/display.php:42
+msgid "Header banner display"
+msgstr "Visualización del banner de cabecera"
+
+#: admin/views/common/tabs/display.php:56
+msgid "Above header"
+msgstr "Encima de la cabecera"
+
+#: admin/views/common/tabs/display.php:69
+msgid "Below header"
+msgstr "Debajo de la cabecera"
+
+#: admin/views/common/tabs/display.php:80
+msgid "Header banner scroll type"
+msgstr "Tipo de desplazamiento del banner de cabecera"
+
+#: admin/views/common/tabs/display.php:92
+msgid "Static"
+msgstr "Estático"
+
+#: admin/views/common/tabs/display.php:105
+msgid "Sticky"
+msgstr "Fijo"
+
+#: admin/views/common/tabs/display.php:117
+msgid "Corner options"
+msgstr "Opciones de esquina"
+
+#: admin/views/common/tabs/display.php:132
+#: classes/class-bulletinwp-customizer.php:232
+msgid "Bottom right"
+msgstr "Abajo a la derecha"
+
+#: admin/views/common/tabs/display.php:146
+#: classes/class-bulletinwp-customizer.php:231
+msgid "Bottom left"
+msgstr "Abajo a la izquierda"
+
+#: admin/views/common/tabs/display.php:160
+#: classes/class-bulletinwp-customizer.php:230
+msgid "Top right"
+msgstr "Arriba a la derecha"
+
+#: admin/views/common/tabs/display.php:174
+#: classes/class-bulletinwp-customizer.php:229
+msgid "Top left"
+msgstr "Arriba a la izquierda"
+
+#: admin/views/common/tabs/display.php:184
+msgid "Content max-width"
+msgstr "Ancho máximo del contenido"
+
+#: admin/views/common/tabs/display.php:185
+msgid "(in px, leave blank for 100% width)"
+msgstr "(en píxeles, dejar en blanco para un ancho del 100%)"
+
+#: admin/views/common/tabs/display.php:191
+msgid "Element max-width"
+msgstr "Ancho máximo del elemento"
+
+#: admin/views/common/tabs/display.php:192
+msgid "(in px, leave blank for max-width of 300px)"
+msgstr "(en píxeles, dejar en blanco para un ancho máximo de 300 píxeles)"
+
+#: admin/views/common/tabs/display.php:209
+#: classes/class-bulletinwp-customizer.php:245
+msgid "Text alignment"
+msgstr "Alineación del texto"
+
+#: admin/views/common/tabs/display.php:223
+#: classes/class-bulletinwp-customizer.php:250
+msgid "Center"
+msgstr "Centro"
+
+#: admin/views/common/tabs/expiry.php:48
+msgid "Expire bulletin"
+msgstr "Expirar el boletín"
+
+#: admin/views/common/tabs/expiry.php:72
+msgid "Expiry date/time"
+msgstr "Fecha/hora de caducidad"
+
+#: admin/views/common/tabs/expiry.php:86
+msgid "Show countdown"
+msgstr "Mostrar cuenta atrás"
+
+#: admin/views/common/tabs/expiry.php:137
+msgid "Override labels"
+msgstr "Anular etiquetas"
+
+#: admin/views/common/tabs/expiry.php:142
+msgid "Enable labels"
+msgstr "Activar etiquetas"
+
+#: admin/views/common/tabs/expiry.php:161
+msgid "Days label"
+msgstr "Etiqueta de días"
+
+#: admin/views/common/tabs/expiry.php:167
+#: frontend/views/partials/pro/countdown.php:48
+msgid "days"
+msgstr "días"
+
+#: admin/views/common/tabs/expiry.php:172
+msgid "Hours label"
+msgstr "Etiqueta de horas"
+
+#: admin/views/common/tabs/expiry.php:178
+#: frontend/views/partials/pro/countdown.php:49
+msgid "hours"
+msgstr "horas"
+
+#: admin/views/common/tabs/expiry.php:183
+msgid "Minutes label"
+msgstr "Etiqueta de minutos"
+
+#: admin/views/common/tabs/expiry.php:189
+msgid "minutes"
+msgstr "minutos"
+
+#: admin/views/common/tabs/expiry.php:194
+msgid "Seconds label"
+msgstr "Etiqueta de segundos"
+
+#: admin/views/common/tabs/expiry.php:200
+msgid "seconds"
+msgstr "segundos"
+
+#: admin/views/common/tabs/expiry.php:211
+msgid "Countdown styling"
+msgstr "Estilo de la cuenta atrás"
+
+#: admin/views/common/tabs/expiry.php:216
+msgid "Alignment on Desktop/Mobile"
+msgstr "Alineación en escritorio/móvil"
+
+#: admin/views/common/tabs/expiry.php:227
+msgid "Left/Top"
+msgstr "Izquierda/Arriba"
+
+#: admin/views/common/tabs/expiry.php:240
+msgid "Right/Bottom"
+msgstr "Derecha/Abajo"
+
+#: admin/views/common/tabs/expiry.php:248
+msgid "Desktop font-size (px)"
+msgstr "Tamaño de fuente en escritorio (px)"
+
+#: admin/views/common/tabs/expiry.php:260
+msgid "Mobile font-size (px)"
+msgstr "Tamaño de fuente en móvil (px)"
+
+#: admin/views/common/tabs/expiry.php:273
+msgid "Enable semicolons between numbers"
+msgstr "Activar separadores entre los números"
+
+#: admin/views/common/tabs/message.php:68
+msgid "Flash"
+msgstr "Destello"
+
+#: admin/views/common/tabs/message.php:72
+msgid "Shake"
+msgstr "Sacudida"
+
+#: admin/views/common/tabs/message.php:76
+msgid "Swing"
+msgstr "Balanceo"
+
+#: admin/views/common/tabs/message.php:80
+msgid "Tada"
+msgstr "Tada"
+
+#: admin/views/common/tabs/message.php:84
+msgid "Heartbeat"
+msgstr "Latido"
+
+#: admin/views/common/tabs/message.php:88
+msgid "Wobble"
+msgstr "Tambaleo"
+
+#: admin/views/common/tabs/message.php:116
+msgid "supports markdown, emojis & links"
+msgstr "admite markdown, emojis y enlaces"
+
+#: admin/views/common/tabs/message.php:126
+msgid "Enter this"
+msgstr "Ingresa esto"
+
+#: admin/views/common/tabs/message.php:129
+msgid "To see this"
+msgstr "Para ver esto"
+
+#: admin/views/common/tabs/message.php:136
+#: admin/views/common/tabs/message.php:141
+msgid "This is bold"
+msgstr "Esto es negrita"
+
+#: admin/views/common/tabs/message.php:149
+#: admin/views/common/tabs/message.php:154
+msgid "This is italic"
+msgstr "Esto es cursiva"
+
+#: admin/views/common/tabs/message.php:162
+#: admin/views/common/tabs/message.php:167
+#: admin/views/common/tabs/message.php:176
+#: admin/views/common/tabs/message.php:184
+#: admin/views/common/tabs/message.php:222
+msgid "link text"
+msgstr "texto del enlace"
+
+#: admin/views/common/tabs/message.php:176
+#: admin/views/common/tabs/message.php:184
+msgid "open in new tab"
+msgstr "abrir en una nueva pestaña"
+
+#: admin/views/common/tabs/message.php:194
+#: admin/views/common/tabs/message.php:199
+msgid "paste codes"
+msgstr "pegar código"
+
+#: admin/views/common/tabs/message.php:194
+#: admin/views/common/tabs/message.php:199
+msgid "with backticks"
+msgstr "con acentos graves"
+
+#: admin/views/common/tabs/message.php:209
+msgid "view full list of emoji commands"
+msgstr "ver lista completa de comandos de emoji"
+
+#: admin/views/common/tabs/message.php:227
+msgid "triggers Easy Popup by ID"
+msgstr "activa Easy Popup por ID"
+
+#: admin/views/common/tabs/message.php:243
+#: admin/views/common/tabs/message.php:301
+#: admin/views/common/tabs/message.php:343
+#: classes/class-bulletinwp-customizer.php:188
+msgid "Tablet and up"
+msgstr "Tableta y superior"
+
+#: admin/views/common/tabs/message.php:256
+#: admin/views/common/tabs/message.php:310
+#: admin/views/common/tabs/message.php:352
+msgid "Mobile only (optional)"
+msgstr "Solo móvil (opcional)"
+
+#: admin/views/common/tabs/message.php:269
+msgid "Add multiple messages"
+msgstr "Agregar múltiples mensajes"
+
+#: admin/views/common/tabs/message.php:377
+msgid "Hide empty fields from cycle"
+msgstr "Ocultar los campos vacíos del ciclo"
+
+#: admin/views/common/tabs/message.php:394
+msgid "Rotation style"
+msgstr "Estilo de rotación"
+
+#: admin/views/common/tabs/message.php:408
+msgid "Cycle through"
+msgstr "Ciclar a través de"
+
+#: admin/views/common/tabs/message.php:422
+msgid "Marquee style"
+msgstr "Estilo de marquesina"
+
+#: admin/views/common/tabs/message.php:434
+msgid "Cycle speed"
+msgstr "Velocidad de ciclo"
+
+#: admin/views/common/tabs/message.php:435
+msgid "(in ms, leave blank for default cycle speed)"
+msgstr "(en ms, deja en blanco para la velocidad de ciclo predeterminada)"
+
+#: admin/views/common/tabs/message.php:447
+msgid "Marquee speed"
+msgstr "Velocidad de la marquesina"
+
+#: admin/views/common/tabs/message.php:448
+msgid "(in ms, leave blank for default marquee speed)"
+msgstr ""
+"(en milisegundos, dejar en blanco para la velocidad predeterminada de la "
+"marquesina)"
+
+#: admin/views/common/tabs/message.php:461
+msgid "Space in between messages"
+msgstr "Espacio entre mensajes"
+
+#: admin/views/common/tabs/message.php:462
+msgid "(in px, leave blank for default spacing)"
+msgstr "(en píxeles, dejar en blanco para el espaciado predeterminado)"
+
+#: admin/views/common/tabs/message.php:480
+msgid "Add button"
+msgstr "Agregar botón"
+
+#: admin/views/common/tabs/message.php:505
+msgid "Button label"
+msgstr "Etiqueta de botón"
+
+#: admin/views/common/tabs/message.php:516
+msgid "Button mobile label"
+msgstr "Etiqueta de botón para móviles"
+
+#: admin/views/common/tabs/message.php:530
+msgid "Button Background color"
+msgstr "Color de Fondo del Botón"
+
+#: admin/views/common/tabs/message.php:543
+msgid "Button Font color"
+msgstr "Color de fuente del botón"
+
+#: admin/views/common/tabs/message.php:559
+msgid "Button Hover background color"
+msgstr "Color de fondo al pasar el ratón por encima del botón"
+
+#: admin/views/common/tabs/message.php:573
+msgid "Button Hover font color"
+msgstr "Color de fuente al pasar el ratón por encima del botón"
+
+#: admin/views/common/tabs/message.php:586
+msgid "Button action"
+msgstr "Acción del botón"
+
+#: admin/views/common/tabs/message.php:599
+msgid "Link"
+msgstr "Enlace"
+
+#: admin/views/common/tabs/message.php:613
+msgid "Custom JS Event"
+msgstr "Evento JS personalizado"
+
+#: admin/views/common/tabs/message.php:627
+msgid "Dismiss Bulletin"
+msgstr "Descartar Boletín"
+
+#: admin/views/common/tabs/message.php:642
+msgid "Trigger Easy Popup"
+msgstr "Activar Easy Popup"
+
+#: admin/views/common/tabs/message.php:652
+msgid "Button link"
+msgstr "Enlace del botón"
+
+#: admin/views/common/tabs/message.php:666
+msgid "Button target"
+msgstr "Destino del botón"
+
+#: admin/views/common/tabs/message.php:679
+msgid "Same tab"
+msgstr "Misma pestaña"
+
+#: admin/views/common/tabs/message.php:691
+msgid "New tab"
+msgstr "Nueva pestaña"
+
+#: admin/views/common/tabs/message.php:700
+msgid "Button JS Event"
+msgstr "Evento JS del botón"
+
+#: admin/views/common/tabs/message.php:713
+#: admin/views/common/tabs/message.php:825
+msgid "Cookie expiry (in hours). Use -1 to dismiss forever"
+msgstr ""
+"Caducidad de la cookie (en horas). Utilice -1 para descartar para siempre."
+
+#: admin/views/common/tabs/message.php:727
+#: admin/views/common/tabs/message.php:734
+msgid "Select easy popup"
+msgstr "Seleccionar Easy Popup"
+
+#: admin/views/common/tabs/message.php:749
+msgid "Button alignment"
+msgstr "Alineación del botón"
+
+#: admin/views/common/tabs/message.php:760
+msgid "Aligned with content"
+msgstr "Alineado con el contenido"
+
+#: admin/views/common/tabs/message.php:773
+msgid "Align right"
+msgstr "Alinear a la derecha"
+
+#: admin/views/common/tabs/message.php:780
+msgid "Button Attention Effect"
+msgstr "Efecto de atención del botón"
+
+#: admin/views/common/tabs/message.php:800
+msgid "Allow user to dismiss bulletin?"
+msgstr "¿Permitir que el usuario descarte el boletín?"
+
+#: admin/views/common/tabs/placement.php:41
+msgid "By content"
+msgstr "Por contenido"
+
+#: admin/views/common/tabs/placement.php:61
+msgid "Show everywhere"
+msgstr "Mostrar en todas partes"
+
+#: admin/views/common/tabs/placement.php:75
+msgid "Show only on certain content"
+msgstr "Mostrar solo en cierto contenido"
+
+#: admin/views/common/tabs/placement.php:87
+msgid "Include"
+msgstr "Incluir"
+
+#: admin/views/common/tabs/placement.php:87
+msgid ""
+"this bulletin on the following pages or posts (one per line, leave empty to "
+"include everywhere)"
+msgstr ""
+"Este boletín en las siguientes páginas o publicaciones (una por línea, dejar "
+"vacío para incluir en todas partes)"
+
+#: admin/views/common/tabs/placement.php:99
+#: admin/views/common/tabs/placement.php:123
+msgid "The domain part of the URL will be stripped automatically."
+msgstr "La parte del dominio de la URL se eliminará automáticamente."
+
+#: admin/views/common/tabs/placement.php:101
+#: admin/views/common/tabs/placement.php:125
+msgid "Use (.*) wildcards to address multiple URLs under a given path."
+msgstr ""
+"Use comodines (.*) para dirigirse a varias URL bajo un determinado camino."
+
+#: admin/views/common/tabs/placement.php:111
+msgid "Exclude"
+msgstr "Excluir"
+
+#: admin/views/common/tabs/placement.php:111
+msgid ""
+"this bulletin on the following pages or posts (one per line, leave empty to "
+"exclude nowhere)"
+msgstr ""
+"Este boletín en las siguientes páginas o publicaciones (una por línea, dejar "
+"vacío para excluir en ninguna parte)"
+
+#: admin/views/common/tabs/placement.php:132
+msgid "By user"
+msgstr "Por usuario"
+
+#: admin/views/common/tabs/placement.php:152
+msgid "Show for everyone"
+msgstr "Mostrar para todos"
+
+#: admin/views/common/tabs/placement.php:165
+msgid "Only logged-in users"
+msgstr "Solo usuarios registrados"
+
+#: admin/views/common/tabs/placement.php:178
+msgid "Only logged-out users"
+msgstr "Solo usuarios no conectados"
+
+#: admin/views/common/tabs/placement.php:192
+msgid "Based on cookie value"
+msgstr "Basado en el valor de la cookie"
+
+#: admin/views/common/tabs/placement.php:206
+msgid "Based on IP address"
+msgstr "Basado en la dirección IP"
+
+#: admin/views/common/tabs/placement.php:220
+msgid "Based on location"
+msgstr "Basado en la ubicación"
+
+#: admin/views/common/tabs/placement.php:231
+msgid "User cookie value"
+msgstr "Valor de la cookie del usuario"
+
+#: admin/views/common/tabs/placement.php:240
+msgid ""
+"Enter the key of the cookie. If this is set on the browser, the bulletin will"
+" show."
+msgstr ""
+"Ingrese la clave de la cookie. Si esto está establecido en el navegador, se "
+"mostrará el boletín."
+
+#: admin/views/common/tabs/placement.php:249
+msgid "User IP address value"
+msgstr "Valor de la dirección IP del usuario"
+
+#: admin/views/common/tabs/placement.php:258
+msgid ""
+"Enter the IP address of the users you want to show the banner to. (IPs "
+"separated by comma)"
+msgstr ""
+"Introduce la dirección IP de los usuarios a los que quieres mostrar el "
+"banner. (IP separadas por comas)"
+
+#: admin/views/common/tabs/placement.php:268
+msgid "User location value"
+msgstr "Valor de la ubicación del usuario"
+
+#: admin/views/common/tabs/placement.php:271
+msgid "Select Location"
+msgstr "Seleccionar ubicación"
+
+#: admin/views/common/tabs/wp-network.php:29
+msgid "Apply to all subsites"
+msgstr "Aplicar a todos los subsitios"
+
+#: admin/views/common/upgrade-panel.php:16
+msgid "Upgrade to PRO"
+msgstr "Actualiza a PRO"
+
+#: admin/views/common/upgrade-panel.php:19
+msgid "Upgrade to get instant access to the following features"
+msgstr ""
+"Actualiza para obtener acceso instantáneo a las siguientes características"
+
+#: admin/views/common/upgrade-panel.php:24
+msgid "Schedule and Expire Bulletins"
+msgstr "Programar y caducar boletines"
+
+#: admin/views/common/upgrade-panel.php:28
+msgid "Add rotating messages or marquees"
+msgstr "Añadir mensajes rotativos o marquesinas"
+
+#: admin/views/common/upgrade-panel.php:32
+msgid "Add a countdown clock"
+msgstr "Agregar un reloj de cuenta regresiva"
+
+#: admin/views/common/upgrade-panel.php:36
+msgid "Include / exclude bulletins on certain pages"
+msgstr "Incluir / excluir boletines en determinadas páginas"
+
+#: admin/views/common/upgrade-panel.php:40
+msgid "Show bulletin for logged-in users"
+msgstr "Mostrar el boletín a los usuarios conectados"
+
+#: admin/views/common/upgrade-panel.php:47
+msgid "Eye-popping icons"
+msgstr "Iconos llamativos"
+
+#: admin/views/common/upgrade-panel.php:51
+msgid "Custom button & Actions"
+msgstr "Botón personalizado y acciones"
+
+#: admin/views/common/upgrade-panel.php:55
+msgid "Custom Google fonts"
+msgstr "Fuentes de Google personalizadas"
+
+#: admin/views/common/upgrade-panel.php:59
+msgid "Add advanced CSS to bulletins"
+msgstr "Agregar CSS avanzado a los boletines"
+
+#: admin/views/common/upgrade-panel.php:63
+msgid "Wordpress Network support"
+msgstr "Soporte para red de WordPress"
+
+#: admin/views/common/upgrade-panel.php:69 admin/views/pages/welcome.php:96
+msgid "from"
+msgstr "desde"
+
+#: admin/views/common/upgrade-panel.php:70 admin/views/pages/welcome.php:99
+msgid "year"
+msgstr "año"
+
+#: admin/views/common/upgrade-panel.php:77
+msgid "See all pricing options"
+msgstr "Ver todas las opciones de precios"
+
+#: admin/views/common/upgrade-panel.php:82 admin/views/pages/welcome.php:108
+msgid "Learn more"
+msgstr "Saber más"
+
+#: admin/views/pages/add-new.php:12
+msgid "Add new bulletin"
+msgstr "Agregar nuevo boletín"
+
+#: admin/views/pages/bulletins.php:11 classes/class-bulletinwp-admin.php:210
+#: classes/class-bulletinwp-bulletins-table.php:16
+msgid "Bulletins"
+msgstr "Boletines"
+
+#: admin/views/pages/bulletins.php:16 classes/class-bulletinwp-admin.php:215
+msgid "Add New"
+msgstr "Añadir nuevo"
+
+#: admin/views/pages/edit.php:249 classes/class-bulletinwp-admin.php:73
+msgid "Edit bulletin"
+msgstr "Editar boletín"
+
+#: admin/views/pages/settings.php:22 classes/class-bulletinwp-admin.php:225
+msgid "Settings"
+msgstr "Ajustes"
+
+#: admin/views/pages/settings.php:32
+msgid "Default color settings"
+msgstr "Configuraciones de color predeterminadas"
+
+#: admin/views/pages/settings.php:33
+msgid ""
+"Setting these will apply as the default colors to all bulletins you publish"
+msgstr ""
+"Establecer estos aplicará los colores predeterminados a todos los boletines "
+"que publiques"
+
+#: admin/views/pages/settings.php:62
+msgid "Header configuration"
+msgstr "Configuración del encabezado"
+
+#: admin/views/pages/settings.php:64
+msgid ""
+"If you want to use the header bulletin under your navbar, or if you have a "
+"fixed header, you should define the css class below."
+msgstr ""
+"Si deseas utilizar el boletín de encabezado debajo de tu barra de navegación,"
+" o si tienes un encabezado fijo, debes definir la clase CSS a continuación."
+
+#: admin/views/pages/settings.php:64
+msgid "For further instruction, please check out"
+msgstr "Para obtener más instrucciones, consulta"
+
+#: admin/views/pages/settings.php:64
+msgid "this video for placing a bulletin"
+msgstr "este video para colocar un boletín"
+
+#: admin/views/pages/settings.php:64
+msgid "under your header"
+msgstr "debajo de tu encabezado"
+
+#: admin/views/pages/settings.php:64
+msgid "or"
+msgstr "o"
+
+#: admin/views/pages/settings.php:64
+msgid "this video if you have a"
+msgstr "este video si tienes un"
+
+#: admin/views/pages/settings.php:64
+msgid "fixed header"
+msgstr "encabezado fijo"
+
+#: admin/views/pages/settings.php:67
+msgid "Header CSS selector"
+msgstr "Selector CSS de encabezado"
+
+#: admin/views/pages/settings.php:81
+msgid "My site has a fixed header"
+msgstr "Mi sitio tiene un encabezado fijo"
+
+#: admin/views/pages/settings.php:95
+msgid "Access control"
+msgstr "Control de acceso"
+
+#: admin/views/pages/settings.php:98
+msgid ""
+"Only allow the following users or roles to manage bulletins. By default only "
+"administrators have access."
+msgstr ""
+"Permitir únicamente a los siguientes usuarios o roles gestionar los "
+"boletines. Por defecto, solo los administradores tienen acceso."
+
+#: admin/views/pages/settings.php:107
+msgid "Select roles"
+msgstr "Seleccionar perfiles"
+
+#: admin/views/pages/settings.php:137 admin/views/pages/settings.php:142
+#: admin/views/pages/settings.php:145
+msgid "Export"
+msgstr "Exportar"
+
+#: admin/views/pages/settings.php:143
+msgid "Exporting..."
+msgstr "Exportando..."
+
+#: admin/views/pages/settings.php:151 admin/views/pages/settings.php:159
+#: admin/views/pages/settings.php:161
+msgid "Import"
+msgstr "Importar"
+
+#: admin/views/pages/settings.php:160
+msgid "Importing..."
+msgstr "Importando..."
+
+#: admin/views/pages/settings.php:168
+msgid "Uninstall"
+msgstr "Desinstalar"
+
+#: admin/views/pages/settings.php:171
+msgid ""
+"Delete all bulletins and settings when Bulletin is deleted. Leave this off to"
+" keep your data, so you can reinstall later and pick up where you left off."
+msgstr ""
+"Borrar todos los boletines y ajustes cuando se borre Bulletin. Déjalo "
+"desactivado para conservar tus datos, así podrás reinstalarlo más adelante y "
+"continuar donde lo dejaste."
+
+#: admin/views/pages/settings.php:192 admin/views/pages/settings.php:195
+msgid "Save"
+msgstr "Guardar"
+
+#: admin/views/pages/settings.php:193
+msgid "Saving..."
+msgstr "Guardando…"
+
+#: admin/views/pages/welcome.php:29
+msgid "Well, hello there!"
+msgstr "¡Buenas, hola!"
+
+#: admin/views/pages/welcome.php:33
+msgid ""
+"Congrats on activating Bulletin. You&apos;re moments away from adding "
+"incredibly easy (and powerful) announcement banners to your site!"
+msgstr ""
+"¡Enhorabuena por activar Bulletin! Estás a momentos de añadir anuncios "
+"increíblemente fáciles (y potentes) a tu sitio."
+
+#: admin/views/pages/welcome.php:37
+msgid "Add my first bulletin"
+msgstr "Añadir mi primer anuncio"
+
+#: admin/views/pages/welcome.php:45
+msgid "Upgrade to Pro"
+msgstr "Actualizar a Pro"
+
+#: admin/views/pages/welcome.php:53
+msgid "Call to actions"
+msgstr "Llamadas a la acción"
+
+#: admin/views/pages/welcome.php:54
+msgid "Add buttons that link to external pages or trigger custom code."
+msgstr ""
+"Añade botones que enlacen a páginas externas o activen código personalizado."
+
+#: admin/views/pages/welcome.php:60
+msgid "Add a countdown"
+msgstr "Añadir una cuenta atrás"
+
+#: admin/views/pages/welcome.php:61
+msgid ""
+"Counting down to something or trying to install a bit of FOMO? We got you "
+"covered."
+msgstr "¿Quieres contar hacia algo o generar un poco de FOMO? Te cubrimos."
+
+#: admin/views/pages/welcome.php:67
+msgid "Custom icons and fonts"
+msgstr "Iconos y fuentes personalizadas"
+
+#: admin/views/pages/welcome.php:68
+msgid "Make it your own using cool icons and stylish google fonts."
+msgstr ""
+"Hazlo único utilizando iconos llamativos y elegantes fuentes de Google."
+
+#: admin/views/pages/welcome.php:74
+msgid "Add multiple messages in one"
+msgstr "Añadir varios mensajes en uno"
+
+#: admin/views/pages/welcome.php:75
+msgid "Rotate through or let them run in marquee style."
+msgstr "Haz que se roten o que se ejecuten en estilo de marquesina."
+
+#: admin/views/pages/welcome.php:81
+msgid "Advanced placement options"
+msgstr "Opciones de ubicación avanzadas"
+
+#: admin/views/pages/welcome.php:82
+msgid ""
+"Show a bulletin only on selected pages on your site. Or only for logged-in "
+"users."
+msgstr ""
+"Muestra un anuncio solo en páginas seleccionadas de tu sitio. O solo para "
+"usuarios registrados."
+
+#: admin/views/pages/welcome.php:88
+msgid "WordPress Network support"
+msgstr "Soporte para redes de WordPress"
+
+#: admin/views/pages/welcome.php:89
+msgid "Run bulletins on all your subsites."
+msgstr "Ejecuta anuncios en todos tus subsitios."
+
+#: admin/views/pages/welcome.php:104
+msgid "Buy now"
+msgstr "Comprar ahora"
+
+#: classes/class-bulletinwp-admin.php:74
+msgid "Empty csv file"
+msgstr "Archivo CSV vacío"
+
+#: classes/class-bulletinwp-admin.php:75
+msgid "File is required"
+msgstr "El archivo es obligatorio"
+
+#: classes/class-bulletinwp-admin.php:76
+msgid "File is invalid"
+msgstr "El archivo no es válido"
+
+#: classes/class-bulletinwp-admin.php:78
+msgid "Please check required fields"
+msgstr "Por favor, verifica los campos obligatorios"
+
+#: classes/class-bulletinwp-admin.php:79
+msgid "Invalid schedule time"
+msgstr "Hora de programación no válida"
+
+#: classes/class-bulletinwp-admin.php:83
+msgid "This field is required"
+msgstr "Este campo es obligatorio"
+
+#: classes/class-bulletinwp-admin.php:84
+msgid "Validation failed."
+msgstr "La validación ha fallado."
+
+#: classes/class-bulletinwp-admin.php:86
+msgid "View now"
+msgstr "Ver ahora"
+
+#: classes/class-bulletinwp-admin.php:220
+msgid "Edit Bulletin"
+msgstr "Editar boletín"
+
+#: classes/class-bulletinwp-admin.php:278
+msgid "Number of items per page"
+msgstr "Número de elementos por página"
+
+#: classes/class-bulletinwp-admin.php:366
+msgid "bulletin"
+msgid_plural "bulletins"
+msgstr[0] "boletín"
+msgstr[1] "boletines"
+
+#: classes/class-bulletinwp-ajax.php:67 classes/class-bulletinwp-ajax.php:608
+#: classes/class-bulletinwp-ajax.php:648
+msgid "Settings saved successfully"
+msgstr "Ajustes guardados correctamente"
+
+#: classes/class-bulletinwp-ajax.php:498
+msgid "Bulletin saved"
+msgstr "Boletín guardado"
+
+#: classes/class-bulletinwp-ajax.php:671
+msgid "Exporting data complete"
+msgstr "Exportación de datos completa"
+
+#: classes/class-bulletinwp-ajax.php:697
+msgid "Importing data complete"
+msgstr "Importación de datos completa"
+
+#: classes/class-bulletinwp-ajax.php:702
+msgid "Invalid csv data"
+msgstr "Datos CSV no válidos"
+
+#: classes/class-bulletinwp-bulletins-table.php:31
+msgid "No bulletins available"
+msgstr "No hay boletines disponibles"
+
+#: classes/class-bulletinwp-bulletins-table.php:80
+#: classes/class-bulletinwp-bulletins-table.php:464
+msgid "Activate"
+msgstr "Activar"
+
+#: classes/class-bulletinwp-bulletins-table.php:81
+#: classes/class-bulletinwp-bulletins-table.php:464
+msgid "Deactivate"
+msgstr "Desactivar"
+
+#: classes/class-bulletinwp-bulletins-table.php:82
+#: classes/class-bulletinwp-bulletins-table.php:465
+msgid "Delete"
+msgstr "Borrar"
+
+#: classes/class-bulletinwp-bulletins-table.php:99
+msgid "Display Type"
+msgstr "Tipo de visualización"
+
+#: classes/class-bulletinwp-bulletins-table.php:103
+msgid "Include on"
+msgstr "Incluir en"
+
+#: classes/class-bulletinwp-bulletins-table.php:104
+msgid "Exclude on "
+msgstr "Excluir en "
+
+#: classes/class-bulletinwp-bulletins-table.php:105
+msgid "User rules"
+msgstr "Reglas de usuario"
+
+#: classes/class-bulletinwp-bulletins-table.php:108
+msgid "Status"
+msgstr "Estado"
+
+#: classes/class-bulletinwp-bulletins-table.php:463
+msgid "Edit"
+msgstr "Editar"
+
+#: classes/class-bulletinwp-bulletins-table.php:471
+msgid "Duplicate"
+msgstr "Duplicar"
+
+#: classes/class-bulletinwp-customizer.php:77
+msgid "Please select"
+msgstr "Selecciona una opción"
+
+#: classes/class-bulletinwp-customizer.php:99
+msgid "Header banner"
+msgstr "Banner de cabecera"
+
+#: classes/class-bulletinwp-customizer.php:195
+msgid "Mobile only"
+msgstr "Solo móvil"
+
+#: classes/class-bulletinwp-customizer.php:215
+msgid "Display type"
+msgstr "Tipo de visualización"
+
+#: classes/class-bulletinwp-customizer.php:224
+msgid "Placement corner option"
+msgstr "Opción de esquina de la ubicación"
+
+#: classes/class-bulletinwp-customizer.php:238
+msgid "Content max-width (in px, leave blank for 100% width)"
+msgstr ""
+"Ancho máximo del contenido (en píxeles, dejar en blanco para un ancho del "
+"100%)"
+
+#: classes/class-bulletinwp-customizer.php:257
+msgid "Font Size (in px, leave blank for default font-size)"
+msgstr ""
+"Tamaño de fuente (en píxeles, dejar en blanco para el tamaño de fuente "
+"predeterminado)"
+
+#: classes/class-bulletinwp-review-notice.php:49
+msgid "Enjoying Bulletin?"
+msgstr "¿Te gusta Bulletin?"
+
+#: classes/class-bulletinwp-review-notice.php:50
+msgid ""
+"A quick review on WordPress.org helps other site owners find it, and it "
+"really makes our day. Thank you!"
+msgstr ""
+"Una breve valoración en WordPress.org ayuda a otros propietarios de sitios a "
+"encontrarlo, y nos alegra el día. ¡Gracias!"
+
+#: classes/class-bulletinwp-review-notice.php:54
+msgid "Leave a review"
+msgstr "Dejar una valoración"
+
+#: classes/class-bulletinwp-review-notice.php:57
+msgid "Maybe later"
+msgstr "Quizás más tarde"
+
+#: classes/class-bulletinwp-review-notice.php:60
+msgid "I already did"
+msgstr "Ya lo he hecho"
+
+#: classes/class-bulletinwp-review-notice.php:79
+msgid "Sorry, you are not allowed to do that."
+msgstr "Lo siento, no tienes permisos para hacer eso."
+
+#: frontend/views/partials/edit-link.php:28
+msgid "edit"
+msgstr "editar"
+
+#: frontend/views/partials/pro/countdown.php:50
+msgid "mins"
+msgstr "min"
+
+#: frontend/views/partials/pro/countdown.php:51
+msgid "secs"
+msgstr "seg"
+
+#: admin/views/common/right-panel.php
+msgid "Dismiss"
+msgstr "Descartar"
+
+#: admin/views/common/right-panel.php
+msgid "Copy"
+msgstr "Copiar"
+
+#: admin/views/common/right-panel.php
+msgid "Copied"
+msgstr "Copiado"

@@ -57,20 +57,44 @@ class BULLETINWP_Language {
     /**
      * Load plugin text domain
      *
+     * The text domain is the WordPress.org slug, bulletin-announcements, so
+     * WordPress.org language packs apply. Bundled translations in /languages
+     * win over the packs (see prefer_bundled_translations()); locales without a
+     * bundled file use the pack. Loaded on init, as WP 6.7+ requires.
+     *
      * @since 3.0.0
+     * @since 3.18.0 Text domain bulletin-announcements (was bulletinwp).
      *
      * @param void
-     * @return void
+     * @return bool
      */
     public function load_text_domain() {
-        $locale = $this->get_locale();
-        $mo_file = "bulletin-{$locale}.mo";
-        // Try to load from the languages directory first.
-        if ( load_textdomain( BULLETINWP_PLUGIN_SLUG, WP_LANG_DIR . '/plugins/' . $mo_file ) ) {
-            return true;
+        add_filter(
+            'load_textdomain_mofile',
+            array($this, 'prefer_bundled_translations'),
+            10,
+            2
+        );
+        return load_plugin_textdomain( BULLETINWP_TEXT_DOMAIN, false, dirname( plugin_basename( BULLETINWP__FILE__ ) ) . '/languages' );
+    }
+
+    /**
+     * Use the bundled translation for a locale when there is one, instead of
+     * the WordPress.org language pack (which WordPress tries first and which is
+     * less complete). Since WP 6.5 the .l10n.php next to the .mo is used first.
+     *
+     * @since 3.18.0
+     *
+     * @param string $mofile Path WordPress is about to load.
+     * @param string $domain Text domain.
+     * @return string
+     */
+    public function prefer_bundled_translations( $mofile, $domain ) {
+        if ( BULLETINWP_TEXT_DOMAIN !== $domain ) {
+            return $mofile;
         }
-        // Load from plugin languages folder.
-        return load_textdomain( BULLETINWP_PLUGIN_SLUG, BULLETINWP_PLUGIN_PATH . 'languages/' . $mo_file );
+        $bundled = BULLETINWP_PLUGIN_PATH . 'languages/' . basename( $mofile );
+        return ( is_readable( $bundled ) ? $bundled : $mofile );
     }
 
     /**

@@ -73,7 +73,7 @@ class BULLETINWP_Customizer {
         $plugin_slug = BULLETINWP_PLUGIN_SLUG;
         $bulletins = BULLETINWP::instance()->sql->get_all_active_bulletins();
         $bulletin_choices = [
-            '' => __( 'Please select', 'bulletinwp' ),
+            '' => __( 'Please select', 'bulletin-announcements' ),
         ];
         $defaults = [
             'id'                => '',
@@ -88,9 +88,9 @@ class BULLETINWP_Customizer {
             'font_size_mobile'  => '',
         ];
         $placement_control_choices = [
-            'top'           => __( 'Header banner', 'bulletinwp' ),
-            'float-bottom'  => __( 'Floating at bottom', 'bulletinwp' ),
-            'sticky-footer' => __( 'Sticky footer', 'bulletinwp' ),
+            'top'           => __( 'Header banner', 'bulletin-announcements' ),
+            'float-bottom'  => __( 'Floating at bottom', 'bulletin-announcements' ),
+            'sticky-footer' => __( 'Sticky footer', 'bulletin-announcements' ),
         ];
         if ( !empty( $bulletins ) ) {
             foreach ( $bulletins as $key => $bulletin ) {
@@ -142,69 +142,69 @@ class BULLETINWP_Customizer {
             'transport' => 'postMessage',
         ] );
         $wp_customize->add_control( "{$plugin_slug}-bulletin-id-control", [
-            'label'    => __( 'Bulletin', 'bulletinwp' ),
+            'label'    => __( 'Bulletin', 'bulletin-announcements' ),
             'section'  => "{$plugin_slug}-customizer-panel-general-section",
             'settings' => "{$plugin_slug}-general-section-bulletin-id",
             'type'     => 'select',
             'choices'  => $bulletin_choices,
         ] );
         $wp_customize->add_control( "{$plugin_slug}-content-control", [
-            'label'       => __( 'Message', 'bulletinwp' ),
-            'description' => __( 'Tablet and up', 'bulletinwp' ),
+            'label'       => __( 'Message', 'bulletin-announcements' ),
+            'description' => __( 'Tablet and up', 'bulletin-announcements' ),
             'section'     => "{$plugin_slug}-customizer-panel-general-section",
             'settings'    => "{$plugin_slug}-general-section-content",
             'type'        => 'textarea',
         ] );
         $wp_customize->add_control( "{$plugin_slug}-mobile-content-control", [
-            'description' => __( 'Mobile only', 'bulletinwp' ),
+            'description' => __( 'Mobile only', 'bulletin-announcements' ),
             'section'     => "{$plugin_slug}-customizer-panel-general-section",
             'settings'    => "{$plugin_slug}-general-section-mobile-content",
             'type'        => 'textarea',
         ] );
         $wp_customize->add_control( new WP_Customize_Color_Control($wp_customize, "{$plugin_slug}-background-color-control", [
-            'label'       => __( 'Colors', 'bulletinwp' ),
-            'description' => __( 'Background color', 'bulletinwp' ),
+            'label'       => __( 'Colors', 'bulletin-announcements' ),
+            'description' => __( 'Background color', 'bulletin-announcements' ),
             'section'     => "{$plugin_slug}-customizer-panel-general-section",
             'settings'    => "{$plugin_slug}-general-section-background-color",
         ]) );
         $wp_customize->add_control( new WP_Customize_Color_Control($wp_customize, "{$plugin_slug}-font-color-control", [
-            'description' => __( 'Font color', 'bulletinwp' ),
+            'description' => __( 'Font color', 'bulletin-announcements' ),
             'section'     => "{$plugin_slug}-customizer-panel-general-section",
             'settings'    => "{$plugin_slug}-general-section-font-color",
         ]) );
         $wp_customize->add_control( "{$plugin_slug}-placement-control", [
-            'label'    => __( 'Display type', 'bulletinwp' ),
+            'label'    => __( 'Display type', 'bulletin-announcements' ),
             'section'  => "{$plugin_slug}-customizer-panel-general-section",
             'settings' => "{$plugin_slug}-general-section-placement",
             'type'     => 'radio',
             'choices'  => $placement_control_choices,
         ] );
         $wp_customize->add_control( "{$plugin_slug}-content-max-width-control", [
-            'label'    => __( 'Content max-width (in px, leave blank for 100% width)', 'bulletinwp' ),
+            'label'    => __( 'Content max-width (in px, leave blank for 100% width)', 'bulletin-announcements' ),
             'section'  => "{$plugin_slug}-customizer-panel-general-section",
             'settings' => "{$plugin_slug}-general-section-content-max-width",
             'type'     => 'number',
         ] );
         $wp_customize->add_control( "{$plugin_slug}-text-alignment-control", [
-            'label'    => __( 'Text alignment', 'bulletinwp' ),
+            'label'    => __( 'Text alignment', 'bulletin-announcements' ),
             'section'  => "{$plugin_slug}-customizer-panel-general-section",
             'settings' => "{$plugin_slug}-general-section-text-alignment",
             'type'     => 'radio',
             'choices'  => [
-                'center' => __( 'Center', 'bulletinwp' ),
-                'left'   => __( 'Left', 'bulletinwp' ),
-                'right'  => __( 'Right', 'bulletinwp' ),
+                'center' => __( 'Center', 'bulletin-announcements' ),
+                'left'   => __( 'Left', 'bulletin-announcements' ),
+                'right'  => __( 'Right', 'bulletin-announcements' ),
             ],
         ] );
         $wp_customize->add_control( "{$plugin_slug}-font-size-control", [
-            'label'       => __( 'Font Size (in px, leave blank for default font-size)', 'bulletinwp' ),
-            'description' => __( 'Desktop', 'bulletinwp' ),
+            'label'       => __( 'Font Size (in px, leave blank for default font-size)', 'bulletin-announcements' ),
+            'description' => __( 'Desktop', 'bulletin-announcements' ),
             'section'     => "{$plugin_slug}-customizer-panel-general-section",
             'settings'    => "{$plugin_slug}-general-section-font-size",
             'type'        => 'number',
         ] );
         $wp_customize->add_control( "{$plugin_slug}-font-size-mobile-control", [
-            'description' => __( 'Mobile', 'bulletinwp' ),
+            'description' => __( 'Mobile', 'bulletin-announcements' ),
             'section'     => "{$plugin_slug}-customizer-panel-general-section",
             'settings'    => "{$plugin_slug}-general-section-font-size-mobile",
             'type'        => 'number',

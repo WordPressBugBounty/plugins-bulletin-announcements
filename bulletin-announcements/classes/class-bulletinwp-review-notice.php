@@ -46,18 +46,18 @@ class BULLETINWP_Review_Notice {
     ?>
     <div class="notice notice-info">
       <p>
-        <strong><?php esc_html_e( 'Enjoying Bulletin?', 'bulletinwp' ) ?></strong>
-        <?php esc_html_e( 'A quick review on WordPress.org helps other site owners find it, and it really makes our day. Thank you!', 'bulletinwp' ) ?>
+        <strong><?php esc_html_e( 'Enjoying Bulletin?', 'bulletin-announcements' ) ?></strong>
+        <?php esc_html_e( 'A quick review on WordPress.org helps other site owners find it, and it really makes our day. Thank you!', 'bulletin-announcements' ) ?>
       </p>
       <p>
         <a class="button button-primary" href="<?php echo esc_url( $this->get_choice_url( 'review' ) ) ?>" target="_blank" rel="noopener noreferrer" onclick="this.closest('.notice').remove()">
-          <?php esc_html_e( 'Leave a review', 'bulletinwp' ) ?>
+          <?php esc_html_e( 'Leave a review', 'bulletin-announcements' ) ?>
         </a>
         <a class="button" href="<?php echo esc_url( $this->get_choice_url( 'later' ) ) ?>">
-          <?php esc_html_e( 'Maybe later', 'bulletinwp' ) ?>
+          <?php esc_html_e( 'Maybe later', 'bulletin-announcements' ) ?>
         </a>
         <a class="button button-link" href="<?php echo esc_url( $this->get_choice_url( 'done' ) ) ?>">
-          <?php esc_html_e( 'I already did', 'bulletinwp' ) ?>
+          <?php esc_html_e( 'I already did', 'bulletin-announcements' ) ?>
         </a>
       </p>
     </div>
@@ -76,7 +76,7 @@ class BULLETINWP_Review_Notice {
     check_admin_referer( self::ACTION );
 
     if ( ! current_user_can( 'manage_options' ) ) {
-      wp_die( esc_html__( 'Sorry, you are not allowed to do that.', 'bulletinwp' ), 403 );
+      wp_die( esc_html__( 'Sorry, you are not allowed to do that.', 'bulletin-announcements' ), 403 );
     }
 
     $choice = isset( $_GET['choice'] ) ? sanitize_key( $_GET['choice'] ) : '';

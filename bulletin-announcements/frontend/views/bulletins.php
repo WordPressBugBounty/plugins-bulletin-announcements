@@ -191,7 +191,7 @@ if ( is_customize_preview() || !empty( $bulletins ) ) {
 
                 <!-- IMAGE (left alignment) -->
                 <?php 
-            if ( isset( $bulletin['add_image'] ) && $bulletin['add_image'] && (isset( $bulletin['image_alignment'] ) && $bulletin['image_alignment'] == 'left') && $placement !== 'corner' ) {
+            if ( bulletinwp_fs()->is__premium_only() && (isset( $bulletin['add_image'] ) && $bulletin['add_image']) && (isset( $bulletin['image_alignment'] ) && $bulletin['image_alignment'] == 'left') && $placement !== 'corner' ) {
                 ?>
                   <?php 
                 include BULLETINWP_PLUGIN_PATH . 'frontend/views/partials/pro/image.php';
@@ -234,7 +234,7 @@ if ( is_customize_preview() || !empty( $bulletins ) ) {
 
                 <!-- IMAGE (right alignment)  -->
                 <?php 
-            if ( isset( $bulletin['add_image'] ) && $bulletin['add_image'] && (isset( $bulletin['image_alignment'] ) && $bulletin['image_alignment'] == 'right') && $placement !== 'corner' ) {
+            if ( bulletinwp_fs()->is__premium_only() && (isset( $bulletin['add_image'] ) && $bulletin['add_image']) && (isset( $bulletin['image_alignment'] ) && $bulletin['image_alignment'] == 'right') && $placement !== 'corner' ) {
                 ?>
                   <?php 
                 include BULLETINWP_PLUGIN_PATH . 'frontend/views/partials/pro/image.php';

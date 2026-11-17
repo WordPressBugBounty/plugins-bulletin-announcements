@@ -4,10 +4,10 @@
  * Plugin Name: Bulletin Announcements
  * Plugin URI: https://rocksolidplugins.com/plugins/bulletin/
  * Description: Publish a slick announcement banner notice across your website or Woocommerce shop. Extend with icons, countdowns, placement rules and more!
- * Version: 3.16.0
+ * Version: 3.19.0
  * Author: Bulletin
  * Author URI: https://rocksolidplugins.com/
- * Text Domain: bulletinwp
+ * Text Domain: bulletin-announcements
  * Domain Path: /languages
  *
  */
@@ -62,6 +62,13 @@ if ( function_exists( 'bulletinwp_fs' ) ) {
         bulletinwp_fs();
         // Signal that SDK was initiated.
         do_action( 'bulletinwp_fs_loaded' );
+        // Show annual prices per year in the in-plugin pricing page, not as a monthly equivalent.
+        bulletinwp_fs()->add_filter( 'pricing/show_annual_in_monthly', '__return_false' );
+        // Dress that page like the pricing table on rocksolidplugins.com (admin/static/rsp-pricing.css; CSS only).
+        // plugin_basename() keeps the path inside the plugins folder when the plugin is symlinked.
+        bulletinwp_fs()->add_filter( 'pricing/css_path', function () {
+            return WP_PLUGIN_DIR . '/' . dirname( plugin_basename( BULLETINWP__FILE__ ) ) . '/admin/static/rsp-pricing.css?v=' . BULLETINWP_PLUGIN_VERSION;
+        } );
     }
     // Classes
     include_once 'classes/class-bulletinwp-activation.php';
@@ -74,7 +81,9 @@ if ( function_exists( 'bulletinwp_fs' ) ) {
     include_once 'classes/class-bulletinwp-helpers.php';
     include_once 'classes/class-bulletinwp-import.php';
     include_once 'classes/class-bulletinwp-language.php';
+    include_once 'classes/class-bulletinwp-markdown.php';
     include_once 'classes/class-bulletinwp-review-notice.php';
+    include_once 'classes/class-rsp-promo-card.php';
     include_once 'classes/class-bulletinwp-sql.php';
     final class BULLETINWP {
         private static $_instance = null;

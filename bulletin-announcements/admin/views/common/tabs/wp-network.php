@@ -21,7 +21,7 @@ if ( is_multisite() && is_main_site() ) {
 
             <div class="tab-heading">
                 <?php 
-    esc_html_e( 'WP Network', 'bulletinwp' );
+    esc_html_e( 'WP Network', 'bulletin-announcements' );
     ?>
             </div>
         </div>
@@ -30,7 +30,7 @@ if ( is_multisite() && is_main_site() ) {
     echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-apply-all-subsites' );
     ?>">
             <?php 
-    esc_html_e( 'Apply to all subsites', 'bulletinwp' );
+    esc_html_e( 'Apply to all subsites', 'bulletin-announcements' );
     ?>
 
             <?php 
@@ -46,10 +46,10 @@ if ( is_multisite() && is_main_site() ) {
     echo esc_attr( ( bulletinwp_fs()->is__premium_only() ? '' : 'pro-disabled' ) );
     ?>"
             data-checked-label="<?php 
-    echo esc_attr( esc_html__( 'Yes', 'bulletinwp' ) );
+    echo esc_attr( esc_html__( 'Yes', 'bulletin-announcements' ) );
     ?>"
             data-unchecked-label="<?php 
-    echo esc_attr( esc_html__( 'No', 'bulletinwp' ) );
+    echo esc_attr( esc_html__( 'No', 'bulletin-announcements' ) );
     ?>"
         >
             <input id="<?php 
@@ -58,7 +58,7 @@ if ( is_multisite() && is_main_site() ) {
     checked( $apply_all_subsites );
     ?> />
             <span class="label"><?php 
-    echo esc_html( ( $apply_all_subsites ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'No', 'bulletinwp' ) ) );
+    echo esc_html( ( $apply_all_subsites ? esc_html__( 'Yes', 'bulletin-announcements' ) : esc_html__( 'No', 'bulletin-announcements' ) ) );
     ?></span>
         </div>
     </div>

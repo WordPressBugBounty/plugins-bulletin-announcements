@@ -14,6 +14,6 @@ echo esc_attr( "{$plugin_slug}-bulletin-admin-edit-link" );
 ?>"
 >
   <?php 
-esc_html_e( 'edit', 'bulletinwp' );
+esc_html_e( 'edit', 'bulletin-announcements' );
 ?>
 </a>

@@ -4,11 +4,21 @@ defined( 'ABSPATH' ) or exit;
 class BULLETINWP_Frontend {
     private static $bulletin_html_comment = '<!-- this cool-looking banner is made using bulletin. https://www.rocksolidplugins.com/plugins/bulletin/ -->';
 
+    /**
+     * Whether the top bulletins were printed at wp_body_open.
+     *
+     * @var bool
+     */
+    private $top_printed = false;
+
     public function __construct() {
         if ( $this->maybe_load_bulletins() ) {
             add_action( 'wp_enqueue_scripts', array($this, 'enqueue_frontend_assets') );
-            // Placement top bulletins
-            add_action( 'wp_head', array($this, 'insert_placement_top_bulletins'), 100 );
+            // Placement top bulletins: printed at the top of <body> so they render in
+            // place with the page (no layout shift). Themes without wp_body_open get
+            // the old behaviour from wp_footer, where JS moves them into place.
+            add_action( 'wp_body_open', array($this, 'insert_placement_top_bulletins'), 1 );
+            add_action( 'wp_footer', array($this, 'insert_placement_top_bulletins_fallback'), 1 );
             // Placement sticky footer bulletins
             add_action( 'wp_footer', array($this, 'insert_placement_sticky_footer_bulletins') );
             // Placement float bottom bulletins
@@ -59,7 +69,6 @@ class BULLETINWP_Frontend {
     public function enqueue_frontend_assets() {
         $plugin_slug = BULLETINWP_PLUGIN_SLUG;
         wp_enqueue_script( 'jquery' );
-        wp_enqueue_script( 'underscore' );
         wp_enqueue_style(
             "{$plugin_slug}-frontend-styles",
             plugin_dir_url( BULLETINWP__FILE__ ) . 'frontend/build/free.css',
@@ -74,7 +83,8 @@ class BULLETINWP_Frontend {
             true
         );
         wp_localize_script( "{$plugin_slug}-frontend-scripts", 'BULLETINWP', [
-            'pluginSlug' => $plugin_slug,
+            'pluginSlug'          => $plugin_slug,
+            'moveAboveHeaderBars' => (bool) apply_filters( 'bulletinwp_move_above_header_bars', false ),
         ] );
     }
 
@@ -87,7 +97,12 @@ class BULLETINWP_Frontend {
      * @since 1.0.0
      *
      */
-    public function insert_bulletins_by_placement( $placement, $corner_position = null ) {
+    public function insert_bulletins_by_placement(
+        $placement,
+        $corner_position = null,
+        $use_generator = true,
+        $filter = null
+    ) {
         $bulletins = [];
         if ( BULLETINWP::instance()->helpers->maybe_in_preview_mode() ) {
             if ( !empty( $bulletin_id = BULLETINWP::instance()->helpers->get_preview_mode_bulletin_id() ) && BULLETINWP::instance()->sql->get_bulletin_data( $bulletin_id, 'placement' ) === $placement ) {
@@ -99,12 +114,15 @@ class BULLETINWP_Frontend {
         } else {
             $bulletins = BULLETINWP::instance()->sql->get_all_active_bulletins_by_placement( $placement, $corner_position );
         }
-        if ( is_customize_preview() || !empty( $bulletins ) ) {
+        if ( $filter ) {
+            $bulletins = array_values( array_filter( $bulletins, $filter ) );
+        }
+        if ( is_customize_preview() && !$filter || !empty( $bulletins ) ) {
             ob_start();
             ?>
-        <!-- only use generator for top placements -->
+        <!-- only use generator for top placements that JS has to move -->
         <?php 
-            if ( $placement === 'top' ) {
+            if ( $placement === 'top' && $use_generator ) {
                 ?>
           <div id="<?php 
                 echo esc_attr( BULLETINWP_PLUGIN_SLUG );
@@ -126,6 +144,34 @@ class BULLETINWP_Frontend {
             $html = ob_get_clean();
             echo wp_kses( self::$bulletin_html_comment, [] );
             echo wp_kses( BULLETINWP::instance()->helpers->get_compressed_html_string( $html ), $this->get_allowed_tags() );
+            // Bars rendered in place: drop ones this visitor dismissed before the
+            // first paint, instead of showing them and removing them later.
+            if ( $placement === 'top' && !$use_generator ) {
+                $this->print_dismissed_check( wp_list_pluck( $bulletins, 'id' ) );
+            }
+        }
+    }
+
+    /**
+     * Inline script that removes dismissed top bulletins before paint. Uses the
+     * same localStorage key and expiry format as the front-end script.
+     *
+     * @param int[] $ids Bulletin IDs.
+     *
+     * @return void
+     * @since 3.17.0
+     */
+    private function print_dismissed_check( $ids ) {
+        $ids = array_values( array_filter( array_map( 'absint', (array) $ids ) ) );
+        if ( !$ids ) {
+            return;
+        }
+        $script = sprintf( '(function(s,ids){try{ids.forEach(function(id){var v=localStorage.getItem(s+"-dismiss-expiry["+id+"]");if(!v)return;var x=(JSON.parse(v)||{}).expires;if(x&&new Date(x)<new Date())return;var e=document.getElementById(s+"-bulletin-item-"+id);if(e)e.parentNode.removeChild(e);});}catch(e){}})(%s,%s);', wp_json_encode( BULLETINWP_PLUGIN_SLUG ), wp_json_encode( $ids ) );
+        if ( function_exists( 'wp_print_inline_script_tag' ) ) {
+            wp_print_inline_script_tag( $script );
+        } else {
+            echo '<script>' . $script . '</script>';
+            // phpcs:ignore WordPress.Security.EscapeOutput -- built from integers and the plugin slug.
         }
     }
 
@@ -227,7 +273,42 @@ class BULLETINWP_Frontend {
      *
      */
     public function insert_placement_top_bulletins() {
-        $this->insert_bulletins_by_placement( 'top' );
+        $this->top_printed = true;
+        // The Customizer preview expects every top bulletin in the hidden generator.
+        if ( is_customize_preview() ) {
+            $this->insert_bulletins_by_placement( 'top' );
+            return;
+        }
+        // "Above header" (the default) renders right here; "below header" still
+        // needs JS to find the header, so it waits in the hidden generator.
+        $this->insert_bulletins_by_placement(
+            'top',
+            null,
+            false,
+            function ( $bulletin ) {
+                return 'below-header' !== ($bulletin['header_banner_style'] ?? '');
+            }
+        );
+        $this->insert_bulletins_by_placement(
+            'top',
+            null,
+            true,
+            function ( $bulletin ) {
+                return 'below-header' === ($bulletin['header_banner_style'] ?? '');
+            }
+        );
+    }
+
+    /**
+     * Top bulletins for themes that don't call wp_body_open().
+     *
+     * @return void
+     * @since 3.17.0
+     */
+    public function insert_placement_top_bulletins_fallback() {
+        if ( !$this->top_printed ) {
+            $this->insert_bulletins_by_placement( 'top' );
+        }
     }
 
     /**

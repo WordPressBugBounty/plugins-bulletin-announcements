@@ -3,24 +3,39 @@
 defined( 'ABSPATH' ) or exit;
 $content_arr = [[
     'icon'    => 'knowledge',
-    'link'    => 'https://www.rocksolidplugins.com/docs/bulletin/',
-    'content' => esc_html__( 'View plugin docs & FAQs', 'bulletinwp' ),
+    'link'    => 'https://rocksolidplugins.com/docs/bulletin/?utm_source=plugin&utm_medium=sidebar&utm_campaign=bulletin',
+    'content' => esc_html__( 'View plugin docs & FAQs', 'bulletin-announcements' ),
 ], [
     'icon'    => 'growth-bars',
     'link'    => 'mailto:info@rocksoliddigital.com?subject=I%20have%20a%20recommendation%20to%20improve%20Bulletin',
-    'content' => esc_html__( 'Suggest a feature for our future development', 'bulletinwp' ),
+    'content' => esc_html__( 'Suggest a feature for our future development', 'bulletin-announcements' ),
 ], [
     'icon'    => 'influencer-star',
     'link'    => 'https://wordpress.org/support/plugin/bulletin-announcements/reviews/?filter=5#postform',
-    'content' => esc_html__( 'Like this plugin? Please give us a 5 star review!', 'bulletinwp' ),
+    'content' => esc_html__( 'Like this plugin? Please give us a 5 star review!', 'bulletin-announcements' ),
 ]];
 // Images url
 $images_url = plugin_dir_url( BULLETINWP__FILE__ ) . 'admin/images/';
 ?>
 
 <div class="right-content-panel-wrapper">
+  <?php 
+// News card, filled from rocksolidplugins.com/promo/notices.json (see classes/class-rsp-promo-card.php)
+$promo_card_shown = function_exists( 'rsp_promo_card_render' ) && rsp_promo_card_render(
+    'bulletin',
+    BULLETINWP_PLUGIN_VERSION,
+    bulletinwp_fs(),
+    [
+        'dismiss' => __( 'Dismiss', 'bulletin-announcements' ),
+        'copy'    => __( 'Copy', 'bulletin-announcements' ),
+        'copied'  => __( 'Copied', 'bulletin-announcements' ),
+        'accent'  => '#324760',
+    ]
+);
+?>
+
   <p class="text-base font-bold mb-5"><?php 
-esc_html_e( 'Explore more from Bulletin', 'bulletinwp' );
+esc_html_e( 'Explore more from Bulletin', 'bulletin-announcements' );
 ?></p>
 
   <?php 
@@ -52,9 +67,10 @@ foreach ( $content_arr as $key => $content ) {
 }
 ?>
 
-  <!-- Bulletin Discount CTA -->
+  <!-- Bulletin Discount CTA (left out while the news card above is showing, so only one offer is on screen) -->
   <?php 
-?>
+if ( !bulletinwp_fs()->is__premium_only() && !$promo_card_shown ) {
+    ?>
   <div class="box-container py-4">
     <div class="flex items-center">
       <div class="ml-4 mr-2">
@@ -64,23 +80,24 @@ foreach ( $content_arr as $key => $content ) {
 
       <div class="shrink-0" style="width: 85px;">
         <img src="<?php 
-echo esc_url( $images_url . 'megaphone.svg' );
-?>" alt="">
+    echo esc_url( $images_url . 'megaphone.svg' );
+    ?>" alt="">
       </div>
     </div>
 
     <div class="px-4 mt-6">
       <a href="<?php 
-echo esc_url( bulletinwp_fs()->pricing_url() );
-?>" class="btn-round w-full">
+    echo esc_url( bulletinwp_fs()->pricing_url() );
+    ?>" class="btn-round w-full">
         <img class="mr-4" src="<?php 
-echo esc_url( $images_url . 'ticket.svg' );
-?>" alt="">
+    echo esc_url( $images_url . 'ticket.svg' );
+    ?>" alt="">
         Buy now
       </a>
     </div>
   </div>
   <?php 
+}
 ?>
 
   <!-- Easy Popups CTA -->

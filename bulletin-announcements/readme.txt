@@ -4,7 +4,7 @@ Tags: announcement bar, notification bar, top bar, sticky banner, countdown
 Requires at least: 5.0
 Requires PHP: 7.2
 Tested up to: 7.1
-Stable tag: 3.16.0
+Stable tag: 3.19.0
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -174,11 +174,36 @@ Take a look at our [Demo site](https://demo.rocksolidplugins.com/bulletin/)
 
 They are kept. Deleting Bulletin leaves your bulletins and settings in the database, so reinstalling picks up where you left off. To remove everything, go to Bulletin > Settings, turn on the Uninstall option and save before deleting the plugin.
 
+= Is Bulletin translated? =
+
+Yes. Bulletin ships complete translations for German, Spanish, French, Dutch, Russian and Simplified Chinese, and picks up community translations from [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/bulletin-announcements/) for every other language. Want to help translate it into yours? Head over there and start translating.
+
 = How can I get access to all features? =
 
 You can get access to more features and priority support by <a href="https://rocksolidplugins.com/plugins/bulletin/?utm_source=WordPress&utm_campaign=wp-org-repo&utm_medium=readme" rel="friend" title="Click here to learn more about Bulletin!">upgrading to our Pro version</a>. Purchasing a Pro license gets you access to the full version of Bulletin, automatic updates and priority support!
 
+= Does the plugin contact any external service? =
+
+The settings screen shows one small news card (a release note or an offer for our own plugins). Its text comes from a public file, https://rocksolidplugins.com/promo/notices.json, which the plugin reads at most twice a day while you are on its settings screens. The request sends the plugin name and version and nothing about your site or its users. The card can be dismissed. [Privacy policy](https://rocksolidplugins.com/privacy-policy/).
+
 == Changelog ==
+
+= 3.19.0 =
+* Settings page: a small news card in the sidebar for release notes and offers. It can be dismissed and reads one public file from rocksolidplugins.com (see the FAQ)
+* The pricing page inside WordPress has a cleaner layout and lists prices per year
+* Fix: in the free version, a bulletin that had an image set while on Pro no longer prints a PHP warning in the bar
+
+= 3.18.0 =
+* Translations: the admin is now fully translated into German, Spanish, French, Dutch, Russian and Simplified Chinese (more than 100 strings were still in English)
+* Translations: Bulletin now uses its WordPress.org text domain (`bulletin-announcements`), so community translations from translate.wordpress.org load automatically in every other language
+* If you added your own `bulletin-{locale}.mo` file, rename it to `bulletin-announcements-{locale}.mo`
+
+= 3.17.0 =
+* Faster: messages are now converted from Markdown on the server, so the front-end script is about 85% smaller (free: 174 KB to 7 KB; Pro: 203 KB to 35 KB)
+* Faster: top bars render in place with the page instead of being moved into position after load, so the page no longer jumps when the bar appears. "Above header" bars now sit at the very top of the page; the `bulletinwp_move_above_header_bars` filter places them directly before your header element as before. "Below header" bars still position with JavaScript
+* Bars a visitor has dismissed are hidden before the page is drawn
+* No longer loads WordPress's Underscore library on the front end
+* Fix: a JavaScript error when "My site has a fixed header" is on and the header selector doesn't exist on the page
 
 = 3.16.0 =
 * New: bulletins and settings are kept when you delete the plugin, so you can reinstall later without losing anything. Turn on Settings > Uninstall > "Delete all bulletins and settings" to remove them instead

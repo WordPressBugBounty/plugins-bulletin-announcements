@@ -17,8 +17,8 @@ isset( $additional_css ) or $additional_css = '';
 $images_dir = plugin_dir_url( BULLETINWP__FILE__ ) . 'admin/images';
 // Button label
 $button_status = ( empty( $id ) ? 'publish' : 'edit' );
-$default_label = ( empty( $id ) ? esc_html__( 'Publish Bulletin', 'bulletinwp' ) : esc_html__( 'Save Bulletin', 'bulletinwp' ) );
-$loading_label = (( empty( $id ) ? esc_html__( 'Publishing', 'bulletinwp' ) : esc_html__( 'Saving', 'bulletinwp' ) )) . '...';
+$default_label = ( empty( $id ) ? esc_html__( 'Publish Bulletin', 'bulletin-announcements' ) : esc_html__( 'Save Bulletin', 'bulletin-announcements' ) );
+$loading_label = (( empty( $id ) ? esc_html__( 'Publishing', 'bulletin-announcements' ) : esc_html__( 'Saving', 'bulletin-announcements' ) )) . '...';
 ?>
 
 <div class="mb-8">
@@ -26,10 +26,10 @@ $loading_label = (( empty( $id ) ? esc_html__( 'Publishing', 'bulletinwp' ) : es
     <label class="heading mb-0 mr-2" for="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-title' );
 ?>"><?php 
-esc_html_e( 'Title', 'bulletinwp' );
+esc_html_e( 'Title', 'bulletin-announcements' );
 ?></label>
     <span class="text-xs"><?php 
-esc_html_e( '(only visible for you)', 'bulletinwp' );
+esc_html_e( '(only visible for you)', 'bulletin-announcements' );
 ?></span>
   </div>
 
@@ -43,7 +43,7 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-title' );
 echo esc_attr( $title );
 ?>"
          placeholder="<?php 
-echo esc_attr( esc_html__( 'Add title', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'Add title', 'bulletin-announcements' ) );
 ?>"
   />
 </div>
@@ -54,7 +54,7 @@ echo esc_attr( esc_html__( 'Add title', 'bulletinwp' ) );
     <!-- Choose bulletin type -->
     <div class="box-container p-4 md:p-8">
       <h3 class="mb-4"><?php 
-esc_html_e( 'Choose bulletin type', 'bulletinwp' );
+esc_html_e( 'Choose bulletin type', 'bulletin-announcements' );
 ?></h3>
 
       <div class="radio-group-wrapper flex flex-wrap">
@@ -78,7 +78,7 @@ checked( $placement === 'top' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-placement-top' );
 ?>">
               <div class="type-name"><?php 
-esc_html_e( 'Header', 'bulletinwp' );
+esc_html_e( 'Header', 'bulletin-announcements' );
 ?></div>
 
               <div class="bulletin-type-image">
@@ -117,7 +117,7 @@ checked( $placement === 'float-bottom' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-placement-float-bottom' );
 ?>">
               <div class="type-name"><?php 
-esc_html_e( 'Floating at bottom', 'bulletinwp' );
+esc_html_e( 'Floating at bottom', 'bulletin-announcements' );
 ?></div>
 
               <div class="bulletin-type-image">
@@ -156,7 +156,7 @@ checked( $placement === 'sticky-footer' );
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-placement-sticky-footer' );
 ?>">
               <div class="type-name"><?php 
-esc_html_e( 'Sticky footer', 'bulletinwp' );
+esc_html_e( 'Sticky footer', 'bulletin-announcements' );
 ?></div>
 
               <div class="bulletin-type-image">
@@ -219,7 +219,7 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-placement-corner' );
 ?>">
               <div class="type-name flex items-center justify-center">
                 <?php 
-esc_html_e( 'Corner', 'bulletinwp' );
+esc_html_e( 'Corner', 'bulletin-announcements' );
 ?>
 
                 <?php 
@@ -255,16 +255,16 @@ echo esc_attr( ( $placement === 'top' ? 'block' : 'none' ) );
 ?>"
       >
         <?php 
-esc_html_e( 'NOTE', 'bulletinwp' );
+esc_html_e( 'NOTE', 'bulletin-announcements' );
 ?>:&nbsp;<?php 
-esc_html_e( 'if this site uses a fixed header, ', 'bulletinwp' );
+esc_html_e( 'if this site uses a fixed header, ', 'bulletin-announcements' );
 ?>
         <a href="<?php 
 echo esc_url( add_query_arg( [
     'page' => BULLETINWP_PLUGIN_SLUG . '-options-settings',
 ], 'admin.php' ) );
 ?>" class="text-orange-100"><?php 
-esc_html_e( 'please add the html tag in settings', 'bulletinwp' );
+esc_html_e( 'please add the html tag in settings', 'bulletin-announcements' );
 ?></a>
       </div>
     </div>
@@ -279,12 +279,12 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-message-tab' );
 ?>">
           <div class="text-base uppercase font-bold">
             <?php 
-esc_html_e( 'Message', 'bulletinwp' );
+esc_html_e( 'Message', 'bulletin-announcements' );
 ?>
           </div>
           <div class="text-sm">
             <?php 
-esc_html_e( 'What you want to say', 'bulletinwp' );
+esc_html_e( 'What you want to say', 'bulletin-announcements' );
 ?>
           </div>
         </div>
@@ -295,12 +295,12 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-display-tab' );
 ?>">
           <div class="text-base uppercase font-bold">
             <?php 
-esc_html_e( 'Display Options', 'bulletinwp' );
+esc_html_e( 'Display Options', 'bulletin-announcements' );
 ?>
           </div>
           <div class="text-sm">
             <?php 
-esc_html_e( 'How you want it to display', 'bulletinwp' );
+esc_html_e( 'How you want it to display', 'bulletin-announcements' );
 ?>
           </div>
         </div>
@@ -311,12 +311,12 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-design-tab' );
 ?>">
           <div class="text-base uppercase font-bold">
             <?php 
-esc_html_e( 'Design', 'bulletinwp' );
+esc_html_e( 'Design', 'bulletin-announcements' );
 ?>
           </div>
           <div class="text-sm">
             <?php 
-esc_html_e( 'Customize your bulletin', 'bulletinwp' );
+esc_html_e( 'Customize your bulletin', 'bulletin-announcements' );
 ?>
           </div>
         </div>
@@ -327,12 +327,12 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-placement-tab' );
 ?>">
           <div class="text-base uppercase font-bold">
             <?php 
-esc_html_e( 'Placement', 'bulletinwp' );
+esc_html_e( 'Placement', 'bulletin-announcements' );
 ?>
           </div>
           <div class="text-sm">
             <?php 
-esc_html_e( 'Where you want to show it', 'bulletinwp' );
+esc_html_e( 'Where you want to show it', 'bulletin-announcements' );
 ?>
           </div>
         </div>
@@ -343,12 +343,12 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-expiry-tab' );
 ?>">
           <div class="text-base uppercase font-bold">
             <?php 
-esc_html_e( 'Expiry', 'bulletinwp' );
+esc_html_e( 'Expiry', 'bulletin-announcements' );
 ?>
           </div>
           <div class="text-sm">
             <?php 
-esc_html_e( 'Set expiry and countdown', 'bulletinwp' );
+esc_html_e( 'Set expiry and countdown', 'bulletin-announcements' );
 ?>
           </div>
         </div>
@@ -359,12 +359,12 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-advanced-tab' );
 ?>">
           <div class="text-base uppercase font-bold">
             <?php 
-esc_html_e( 'Advanced', 'bulletinwp' );
+esc_html_e( 'Advanced', 'bulletin-announcements' );
 ?>
           </div>
           <div class="text-sm">
             <?php 
-esc_html_e( 'Add custom CSS & more', 'bulletinwp' );
+esc_html_e( 'Add custom CSS & more', 'bulletin-announcements' );
 ?>
           </div>
         </div>
@@ -378,12 +378,12 @@ if ( is_multisite() && is_main_site() ) {
     ?>">
             <div class="text-base uppercase font-bold">
               <?php 
-    esc_html_e( 'WP Network', 'bulletinwp' );
+    esc_html_e( 'WP Network', 'bulletin-announcements' );
     ?>
             </div>
             <div class="text-sm">
               <?php 
-    esc_html_e( 'Configure bulletins on networks', 'bulletinwp' );
+    esc_html_e( 'Configure bulletins on networks', 'bulletin-announcements' );
     ?>
             </div>
           </div>
@@ -439,7 +439,7 @@ echo esc_attr( ( !empty( $link ) ? 'inline-flex' : 'none' ) );
 ?>; width: 80%;"
       >
         <?php 
-echo esc_html( ( $is_activated ? esc_html__( 'View', 'bulletinwp' ) : esc_html__( 'Preview', 'bulletinwp' ) ) );
+echo esc_html( ( $is_activated ? esc_html__( 'View', 'bulletin-announcements' ) : esc_html__( 'Preview', 'bulletin-announcements' ) ) );
 ?>
         <img src="<?php 
 echo esc_url( $images_dir . '/angle.svg' );
@@ -450,10 +450,10 @@ echo esc_url( $images_dir . '/angle.svg' );
       <div class="mb-8">
         <div class="checkbox-wrapper toggle-switch active-data-label"
              data-checked-label="<?php 
-echo esc_attr( esc_html__( 'Active', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'Active', 'bulletin-announcements' ) );
 ?>"
              data-unchecked-label="<?php 
-echo esc_attr( esc_html__( 'Inactive', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'Inactive', 'bulletin-announcements' ) );
 ?>"
         >
           <input type="checkbox" name="isActivated" <?php 
@@ -462,7 +462,7 @@ checked( $is_activated );
 echo esc_html( ( isset( $add_schedule ) && $add_schedule ? 'disabled' : '' ) );
 ?> />
           <span class="label active-switch-label"><?php 
-echo esc_html( ( $is_activated ? esc_html__( 'Active', 'bulletinwp' ) : esc_html__( 'Inactive', 'bulletinwp' ) ) );
+echo esc_html( ( $is_activated ? esc_html__( 'Active', 'bulletin-announcements' ) : esc_html__( 'Inactive', 'bulletin-announcements' ) ) );
 ?></span>
         </div>
       </div>

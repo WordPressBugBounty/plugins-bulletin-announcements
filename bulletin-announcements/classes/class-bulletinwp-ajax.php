@@ -53,7 +53,7 @@ class BULLETINWP_Ajax {
             }
         }
         wp_send_json_success( [
-            'message' => __( 'Settings saved successfully', 'bulletinwp' ),
+            'message' => __( 'Settings saved successfully', 'bulletin-announcements' ),
         ] );
     }
 
@@ -215,7 +215,7 @@ class BULLETINWP_Ajax {
             'edit_page_params' => $edit_page_params,
             'bulletin_link'    => $bulletin_link,
             'updated_data'     => $updated_data,
-            'message'          => __( 'Bulletin saved', 'bulletinwp' ),
+            'message'          => __( 'Bulletin saved', 'bulletin-announcements' ),
         ] );
     }
 
@@ -261,7 +261,7 @@ class BULLETINWP_Ajax {
             }
         }
         wp_send_json_success( [
-            'message' => __( 'Settings saved successfully', 'bulletinwp' ),
+            'message' => __( 'Settings saved successfully', 'bulletin-announcements' ),
         ] );
     }
 
@@ -293,7 +293,7 @@ class BULLETINWP_Ajax {
             }
         }
         wp_send_json_success( [
-            'message' => __( 'Settings saved successfully', 'bulletinwp' ),
+            'message' => __( 'Settings saved successfully', 'bulletin-announcements' ),
         ] );
     }
 
@@ -313,7 +313,7 @@ class BULLETINWP_Ajax {
         $filename = 'bulletins_' . date( 'Y-m-d' ) . '.csv';
         $bulletins = BULLETINWP::instance()->export->get_export_data();
         wp_send_json_success( [
-            'message'   => __( 'Exporting data complete', 'bulletinwp' ),
+            'message'   => __( 'Exporting data complete', 'bulletin-announcements' ),
             'filename'  => $filename,
             'bulletins' => $bulletins,
         ] );
@@ -336,11 +336,11 @@ class BULLETINWP_Ajax {
         $bulletins = BULLETINWP::instance()->helpers->array_map_recursive( 'sanitize_text_field', $_POST['bulletins'] );
         if ( !empty( $bulletins ) && BULLETINWP::instance()->import->import_csv_data( $bulletins ) ) {
             wp_send_json_success( [
-                'message' => __( 'Importing data complete', 'bulletinwp' ),
+                'message' => __( 'Importing data complete', 'bulletin-announcements' ),
             ] );
         }
         wp_send_json_success( [
-            'message' => __( 'Invalid csv data', 'bulletinwp' ),
+            'message' => __( 'Invalid csv data', 'bulletin-announcements' ),
         ] );
     }
 

@@ -46,7 +46,7 @@ echo esc_url( $images_dir . '/tab-icon/message.svg' );
 
         <div class="tab-heading">
         <?php 
-esc_html_e( 'Design', 'bulletinwp' );
+esc_html_e( 'Design', 'bulletin-announcements' );
 ?>
         </div>
     </div>
@@ -54,7 +54,7 @@ esc_html_e( 'Design', 'bulletinwp' );
     <div>
         <div class="heading">
         <?php 
-esc_html_e( 'Colors', 'bulletinwp' );
+esc_html_e( 'Colors', 'bulletin-announcements' );
 ?>
         </div>
 
@@ -65,7 +65,7 @@ esc_html_e( 'Colors', 'bulletinwp' );
               <label class="mb-2" for="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-background-color' );
 ?>"><?php 
-_e( 'Background color', 'bulletinwp' );
+_e( 'Background color', 'bulletin-announcements' );
 ?></label>
               <input id="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-background-color' );
@@ -85,7 +85,7 @@ echo esc_attr( $background_color );
               <label class="mb-2" for="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-font-color' );
 ?>"><?php 
-_e( 'Font color', 'bulletinwp' );
+_e( 'Font color', 'bulletin-announcements' );
 ?></label>
               <input id="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-font-color' );
@@ -106,10 +106,10 @@ echo esc_attr( $font_color );
     <div class="mt-8">
         <div>
         <span class="heading mr-2"> <?php 
-esc_html_e( 'Font Size', 'bulletinwp' );
+esc_html_e( 'Font Size', 'bulletin-announcements' );
 ?> </span>
         <span class="text-xs"><?php 
-esc_html_e( '(in px, leave blank for default font-size)', 'bulletinwp' );
+esc_html_e( '(in px, leave blank for default font-size)', 'bulletin-announcements' );
 ?></span>
         </div>
 
@@ -120,7 +120,7 @@ esc_html_e( '(in px, leave blank for default font-size)', 'bulletinwp' );
             <label for="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-font-size' );
 ?>"><?php 
-esc_html_e( 'Desktop', 'bulletinwp' );
+esc_html_e( 'Desktop', 'bulletin-announcements' );
 ?></label>
             <input id="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-font-size' );
@@ -139,7 +139,7 @@ echo esc_attr( $font_size );
             <label for="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-mobile-font-size' );
 ?>"><?php 
-esc_html_e( 'Mobile', 'bulletinwp' );
+esc_html_e( 'Mobile', 'bulletin-announcements' );
 ?></label>
             <input id="<?php 
 echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-mobile-font-size' );
@@ -162,10 +162,10 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-text-vertical-padding-wrapper' );
         class="mt-8">
         <div>
         <span class="heading mr-2"> <?php 
-esc_html_e( 'Text Vertical Padding', 'bulletinwp' );
+esc_html_e( 'Text Vertical Padding', 'bulletin-announcements' );
 ?> </span>
         <span class="text-xs"><?php 
-esc_html_e( '(in px, leave blank for default vertical padding)', 'bulletinwp' );
+esc_html_e( '(in px, leave blank for default vertical padding)', 'bulletin-announcements' );
 ?></span>
         </div>
 
@@ -192,7 +192,7 @@ echo esc_attr( $text_vertical_padding );
     <div class="mt-8">
       <div class="heading flex items-center">
         <?php 
-esc_html_e( 'Add icon', 'bulletinwp' );
+esc_html_e( 'Add icon', 'bulletin-announcements' );
 ?>
 
         <?php 
@@ -223,7 +223,7 @@ checked( $add_icon === 'none' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'None', 'bulletinwp' );
+esc_html_e( 'None', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -245,7 +245,7 @@ checked( $add_icon === 'from-set' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Original set', 'bulletinwp' );
+esc_html_e( 'Original set', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -267,7 +267,7 @@ checked( $add_icon === 'from-set-solid' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Solid set', 'bulletinwp' );
+esc_html_e( 'Solid set', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -289,7 +289,7 @@ checked( $add_icon === 'from-set-outline' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Outline set', 'bulletinwp' );
+esc_html_e( 'Outline set', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -311,7 +311,7 @@ checked( $add_icon === 'upload-own' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Upload my own', 'bulletinwp' );
+esc_html_e( 'Upload my own', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -332,7 +332,7 @@ echo esc_attr( ( $placement !== 'corner' ? 'block' : 'none' ) );
     >
         <div class="heading flex items-center">
         <?php 
-esc_html_e( 'Add image', 'bulletinwp' );
+esc_html_e( 'Add image', 'bulletin-announcements' );
 ?>
 
         <?php 
@@ -349,10 +349,10 @@ esc_html_e( 'Add image', 'bulletinwp' );
 echo esc_attr( ( bulletinwp_fs()->is__premium_only() ? '' : 'pro-disabled' ) );
 ?>"
             data-checked-label="<?php 
-echo esc_attr( esc_html__( 'Yes', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'Yes', 'bulletin-announcements' ) );
 ?>"
             data-unchecked-label="<?php 
-echo esc_attr( esc_html__( 'No', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'No', 'bulletin-announcements' ) );
 ?>"
             data-hide-show-elements="<?php 
 echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-upload-image-element' );
@@ -366,7 +366,7 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-image-max-width-element' );
 checked( $add_image );
 ?> />
         <span class="label"><?php 
-echo esc_html( ( $add_image ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'No', 'bulletinwp' ) ) );
+echo esc_html( ( $add_image ? esc_html__( 'Yes', 'bulletin-announcements' ) : esc_html__( 'No', 'bulletin-announcements' ) ) );
 ?></span>
         </div>
 
@@ -378,7 +378,7 @@ echo esc_html( ( $add_image ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'N
     <div class="mt-8">
         <div class="heading flex items-center">
         <?php 
-esc_html_e( 'Fonts', 'bulletinwp' );
+esc_html_e( 'Fonts', 'bulletin-announcements' );
 ?>
 
         <?php 
@@ -408,7 +408,7 @@ checked( $fonts === 'inherit' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Inherit from site', 'bulletinwp' );
+esc_html_e( 'Inherit from site', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -430,7 +430,7 @@ checked( $fonts === 'google-fonts' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Google fonts', 'bulletinwp' );
+esc_html_e( 'Google fonts', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>

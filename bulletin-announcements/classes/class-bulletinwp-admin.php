@@ -56,20 +56,20 @@ class BULLETINWP_Admin {
                 'buildPath'      => wp_parse_url( plugin_dir_url( BULLETINWP__FILE__ ) . 'admin/build', PHP_URL_PATH ),
                 'timezoneString' => BULLETINWP::instance()->helpers->get_timezone_string(),
                 'translations'   => [
-                    'editBulletin'              => __( 'Edit bulletin', 'bulletinwp' ),
-                    'emptyCSVFile'              => __( 'Empty csv file', 'bulletinwp' ),
-                    'fileIsRequired'            => __( 'File is required', 'bulletinwp' ),
-                    'fileIsInvalid'             => __( 'File is invalid', 'bulletinwp' ),
-                    'inactive'                  => __( 'Inactive', 'bulletinwp' ),
-                    'pleaseCheckRequiredFields' => __( 'Please check required fields', 'bulletinwp' ),
-                    'invalidScheduleTime'       => __( 'Invalid schedule time', 'bulletinwp' ),
-                    'preview'                   => __( 'Preview', 'bulletinwp' ),
-                    'saveBulletin'              => __( 'Save Bulletin', 'bulletinwp' ),
-                    'saving'                    => __( 'Saving', 'bulletinwp' ),
-                    'thisFieldIsRequired'       => __( 'This field is required', 'bulletinwp' ),
-                    'validationFailed'          => __( 'Validation failed.', 'bulletinwp' ),
-                    'view'                      => __( 'View', 'bulletinwp' ),
-                    'viewNow'                   => __( 'View now', 'bulletinwp' ),
+                    'editBulletin'              => __( 'Edit bulletin', 'bulletin-announcements' ),
+                    'emptyCSVFile'              => __( 'Empty csv file', 'bulletin-announcements' ),
+                    'fileIsRequired'            => __( 'File is required', 'bulletin-announcements' ),
+                    'fileIsInvalid'             => __( 'File is invalid', 'bulletin-announcements' ),
+                    'inactive'                  => __( 'Inactive', 'bulletin-announcements' ),
+                    'pleaseCheckRequiredFields' => __( 'Please check required fields', 'bulletin-announcements' ),
+                    'invalidScheduleTime'       => __( 'Invalid schedule time', 'bulletin-announcements' ),
+                    'preview'                   => __( 'Preview', 'bulletin-announcements' ),
+                    'saveBulletin'              => __( 'Save Bulletin', 'bulletin-announcements' ),
+                    'saving'                    => __( 'Saving', 'bulletin-announcements' ),
+                    'thisFieldIsRequired'       => __( 'This field is required', 'bulletin-announcements' ),
+                    'validationFailed'          => __( 'Validation failed.', 'bulletin-announcements' ),
+                    'view'                      => __( 'View', 'bulletin-announcements' ),
+                    'viewNow'                   => __( 'View now', 'bulletin-announcements' ),
                 ],
             ] );
         }
@@ -180,22 +180,22 @@ class BULLETINWP_Admin {
         add_action( "load-{$bulletins_page}", array($this, 'add_bulletins_page_screen_options') );
         $submenu_pages = [
             [
-                'title' => __( 'Bulletins', 'bulletinwp' ),
+                'title' => __( 'Bulletins', 'bulletin-announcements' ),
                 'slug'  => self::$menu_page_base_slug,
                 'name'  => 'bulletins',
             ],
             [
-                'title' => __( 'Add New', 'bulletinwp' ),
+                'title' => __( 'Add New', 'bulletin-announcements' ),
                 'slug'  => self::$menu_page_base_slug . '-add-new',
                 'name'  => 'add_new',
             ],
             [
-                'title' => __( 'Edit Bulletin', 'bulletinwp' ),
+                'title' => __( 'Edit Bulletin', 'bulletin-announcements' ),
                 'slug'  => self::$menu_page_base_slug . '-edit',
                 'name'  => 'edit',
             ],
             [
-                'title' => __( 'Settings', 'bulletinwp' ),
+                'title' => __( 'Settings', 'bulletin-announcements' ),
                 'slug'  => self::$menu_page_base_slug . '-settings',
                 'name'  => 'settings',
             ]
@@ -245,7 +245,7 @@ class BULLETINWP_Admin {
         $plugin_slug = BULLETINWP_PLUGIN_SLUG;
         $option = 'per_page';
         $args = [
-            'label'   => __( 'Number of items per page', 'bulletinwp' ) . ':',
+            'label'   => __( 'Number of items per page', 'bulletin-announcements' ) . ':',
             'default' => 20,
             'option'  => "{$plugin_slug}_bulletins_per_page",
         ];
@@ -327,7 +327,7 @@ class BULLETINWP_Admin {
                             'bulletin',
                             'bulletins',
                             $bulletins_count,
-                            'bulletinwp'
+                            'bulletin-announcements'
                         ),
                         $action_label
                     ) );

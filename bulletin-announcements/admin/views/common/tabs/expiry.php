@@ -20,14 +20,14 @@ echo esc_url( $images_dir . '/tab-icon/message.svg' );
 
         <div class="tab-heading">
             <?php 
-esc_html_e( 'Expiry', 'bulletinwp' );
+esc_html_e( 'Expiry', 'bulletin-announcements' );
 ?>
         </div>
     </div>
 
     <div class="heading flex items-center">
         <?php 
-esc_html_e( 'Expire bulletin', 'bulletinwp' );
+esc_html_e( 'Expire bulletin', 'bulletin-announcements' );
 ?>
 
         <?php 
@@ -43,10 +43,10 @@ esc_html_e( 'Expire bulletin', 'bulletinwp' );
 echo esc_attr( ( bulletinwp_fs()->is__premium_only() ? '' : 'pro-disabled' ) );
 ?>"
             data-checked-label="<?php 
-echo esc_attr( esc_html__( 'Yes', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'Yes', 'bulletin-announcements' ) );
 ?>"
             data-unchecked-label="<?php 
-echo esc_attr( esc_html__( 'No', 'bulletinwp' ) );
+echo esc_attr( esc_html__( 'No', 'bulletin-announcements' ) );
 ?>"
             data-hide-show-elements="<?php 
 echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-countdown-element' );
@@ -56,7 +56,7 @@ echo esc_attr( '#' . BULLETINWP_PLUGIN_SLUG . '-countdown-element' );
 checked( $add_countdown );
 ?> />
         <span class="label add-countdown-label"><?php 
-echo esc_html( ( $add_countdown ? esc_html__( 'Yes', 'bulletinwp' ) : esc_html__( 'No', 'bulletinwp' ) ) );
+echo esc_html( ( $add_countdown ? esc_html__( 'Yes', 'bulletin-announcements' ) : esc_html__( 'No', 'bulletin-announcements' ) ) );
 ?></span>
     </div>
 

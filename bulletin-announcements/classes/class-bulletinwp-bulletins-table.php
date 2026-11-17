@@ -11,8 +11,8 @@ class BULLETINWP_Bulletins_Table extends WP_List_Table {
 
     public function __construct() {
         parent::__construct( [
-            'singular' => __( 'Bulletin', 'bulletinwp' ),
-            'plural'   => __( 'Bulletins', 'bulletinwp' ),
+            'singular' => __( 'Bulletin', 'bulletin-announcements' ),
+            'plural'   => __( 'Bulletins', 'bulletin-announcements' ),
             'ajax'     => false,
         ] );
     }
@@ -27,7 +27,7 @@ class BULLETINWP_Bulletins_Table extends WP_List_Table {
      *
      */
     public function no_items() {
-        echo __( 'No bulletins available', 'bulletinwp' );
+        echo __( 'No bulletins available', 'bulletin-announcements' );
     }
 
     /**
@@ -72,9 +72,9 @@ class BULLETINWP_Bulletins_Table extends WP_List_Table {
      */
     public function get_bulk_actions() {
         return [
-            'activate'   => __( 'Activate', 'bulletinwp' ),
-            'deactivate' => __( 'Deactivate', 'bulletinwp' ),
-            'delete'     => __( 'Delete', 'bulletinwp' ),
+            'activate'   => __( 'Activate', 'bulletin-announcements' ),
+            'deactivate' => __( 'Deactivate', 'bulletin-announcements' ),
+            'delete'     => __( 'Delete', 'bulletin-announcements' ),
         ];
     }
 
@@ -90,10 +90,10 @@ class BULLETINWP_Bulletins_Table extends WP_List_Table {
     public function get_columns() {
         $columns = [
             'cb'             => '<input type="checkbox" />',
-            'bulletin_title' => __( 'Title', 'bulletinwp' ),
-            'display_type'   => __( 'Display Type', 'bulletinwp' ),
+            'bulletin_title' => __( 'Title', 'bulletin-announcements' ),
+            'display_type'   => __( 'Display Type', 'bulletin-announcements' ),
         ];
-        $columns['status'] = __( 'Status', 'bulletinwp' );
+        $columns['status'] = __( 'Status', 'bulletin-announcements' );
         return $columns;
     }
 
@@ -232,13 +232,13 @@ class BULLETINWP_Bulletins_Table extends WP_List_Table {
                 $is_activated = $bulletin['is_activated'];
                 $scheduled = ( isset( $bulletin['add_schedule'] ) && $bulletin['add_schedule'] ? $bulletin['add_schedule'] : null );
                 $status = '<div class="checkbox-wrapper toggle-switch"
-                              data-checked-label="' . __( 'Active', 'bulletinwp' ) . '"
-                              data-unchecked-label="' . __( 'Inactive', 'bulletinwp' ) . '"
+                              data-checked-label="' . __( 'Active', 'bulletin-announcements' ) . '"
+                              data-unchecked-label="' . __( 'Inactive', 'bulletin-announcements' ) . '"
                               data-status-action="' . (( $is_activated ? 'deactivate' : 'activate' )) . '"
                               data-bulletin-id="' . $bulletin['id'] . '"
                          >
                            <input type="checkbox" name="isActivated" ' . (( $is_activated ? 'checked' : '' )) . '/>
-                           <span class="label">' . (( $is_activated ? __( 'Active', 'bulletinwp' ) : __( 'Inactive', 'bulletinwp' ) )) . '</span>
+                           <span class="label">' . (( $is_activated ? __( 'Active', 'bulletin-announcements' ) : __( 'Inactive', 'bulletin-announcements' ) )) . '</span>
                          </div>';
                 if ( isset( $bulletin['placement'] ) ) {
                     switch ( $bulletin['placement'] ) {
@@ -316,12 +316,12 @@ class BULLETINWP_Bulletins_Table extends WP_List_Table {
             $bulletin_title = '(no title)';
         }
         $title_status_class = 'title-status-' . $item['id'];
-        $title_html = '<strong><a class="row-title" href="' . $edit_link . '">' . $bulletin_title . '</a> <span class="' . $title_status_class . '"> ' . (( !$is_activated ? '&ndash;&nbsp;' . __( 'Inactive', 'bulletinwp' ) : '' )) . ' </span> </strong>';
+        $title_html = '<strong><a class="row-title" href="' . $edit_link . '">' . $bulletin_title . '</a> <span class="' . $title_status_class . '"> ' . (( !$is_activated ? '&ndash;&nbsp;' . __( 'Inactive', 'bulletin-announcements' ) : '' )) . ' </span> </strong>';
         $actions = [
-            'edit'          => '<a href="' . $edit_link . '">' . __( 'Edit', 'bulletinwp' ) . '</a>',
-            'change_status' => '<a href="' . (( $item['is_activated'] ? $deactivate_link : $activate_link )) . '">' . (( $item['is_activated'] ? __( 'Deactivate', 'bulletinwp' ) : __( 'Activate', 'bulletinwp' ) )) . '</a>',
-            'delete'        => '<a href="' . $delete_link . '">' . __( 'Delete', 'bulletinwp' ) . '</a>',
-            'view'          => '<a href="' . $bulletin_link . '" target="_blank">' . (( $item['is_activated'] ? __( 'View', 'bulletinwp' ) : __( 'Preview', 'bulletinwp' ) )) . '</a>',
+            'edit'          => '<a href="' . $edit_link . '">' . __( 'Edit', 'bulletin-announcements' ) . '</a>',
+            'change_status' => '<a href="' . (( $item['is_activated'] ? $deactivate_link : $activate_link )) . '">' . (( $item['is_activated'] ? __( 'Deactivate', 'bulletin-announcements' ) : __( 'Activate', 'bulletin-announcements' ) )) . '</a>',
+            'delete'        => '<a href="' . $delete_link . '">' . __( 'Delete', 'bulletin-announcements' ) . '</a>',
+            'view'          => '<a href="' . $bulletin_link . '" target="_blank">' . (( $item['is_activated'] ? __( 'View', 'bulletin-announcements' ) : __( 'Preview', 'bulletin-announcements' ) )) . '</a>',
         ];
         return sprintf( '%1$s %2$s', $title_html, $this->row_actions( $actions ) );
     }

@@ -8,12 +8,12 @@ $bulletins_table = new BULLETINWP_Bulletins_Table();
 
 <div id="<?php echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-admin' ) ?>">
   <div class="<?php echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-admin-bulletins wrap' ) ?>">
-    <h1 class="wp-heading-inline"><?php esc_html_e( 'Bulletins', 'bulletinwp' ) ?></h1>
+    <h1 class="wp-heading-inline"><?php esc_html_e( 'Bulletins', 'bulletin-announcements' ) ?></h1>
 
     <a href="<?php echo esc_url( add_query_arg( [ 'page' => BULLETINWP_PLUGIN_SLUG . '-options-add-new' ], 'admin.php' ) ) ?>"
        class="page-title-action btn-no-underline"
     >
-      <?php esc_html_e( 'Add New', 'bulletinwp' ); ?>
+      <?php esc_html_e( 'Add New', 'bulletin-announcements' ); ?>
     </a>
 
     <hr class="wp-header-end">

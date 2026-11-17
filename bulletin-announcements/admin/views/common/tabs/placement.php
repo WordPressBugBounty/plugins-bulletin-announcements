@@ -23,7 +23,7 @@ echo esc_url( $images_dir . '/tab-icon/message.svg' );
 
         <div class="tab-heading">
             <?php 
-esc_html_e( 'Placement', 'bulletinwp' );
+esc_html_e( 'Placement', 'bulletin-announcements' );
 ?>
         </div>
     </div>
@@ -31,7 +31,7 @@ esc_html_e( 'Placement', 'bulletinwp' );
     <!-- Actual Pro Feat -->
     <div class="heading flex items-center">
         <?php 
-esc_html_e( 'By content', 'bulletinwp' );
+esc_html_e( 'By content', 'bulletin-announcements' );
 ?>
 
         <?php 
@@ -60,7 +60,7 @@ checked( $placement_by_content === 'everywhere' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Show everywhere', 'bulletinwp' );
+esc_html_e( 'Show everywhere', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -84,7 +84,7 @@ checked( $placement_by_content === 'selected-content' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Show only on certain content', 'bulletinwp' );
+esc_html_e( 'Show only on certain content', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -96,7 +96,7 @@ esc_html_e( 'Show only on certain content', 'bulletinwp' );
     <div class="mt-8">
         <div class="heading flex items-center">
             <?php 
-esc_html_e( 'By user', 'bulletinwp' );
+esc_html_e( 'By user', 'bulletin-announcements' );
 ?>
 
             <?php 
@@ -125,7 +125,7 @@ checked( $placement_by_user === 'everyone' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Show for everyone', 'bulletinwp' );
+esc_html_e( 'Show for everyone', 'bulletin-announcements' );
 ?></span>
                 </label>
             </div>
@@ -144,7 +144,7 @@ checked( $placement_by_user === 'logged-in-users' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Only logged-in users', 'bulletinwp' );
+esc_html_e( 'Only logged-in users', 'bulletin-announcements' );
 ?></span>
                 </label>
             </div>
@@ -163,7 +163,7 @@ checked( $placement_by_user === 'logged-out-users' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Only logged-out users', 'bulletinwp' );
+esc_html_e( 'Only logged-out users', 'bulletin-announcements' );
 ?></span>
                 </label>
             </div>
@@ -185,7 +185,7 @@ checked( $placement_by_user === 'cookie-value' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Based on cookie value', 'bulletinwp' );
+esc_html_e( 'Based on cookie value', 'bulletin-announcements' );
 ?></span>
                 </label>
             </div>
@@ -207,7 +207,7 @@ checked( $placement_by_user === 'ip-address' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Based on IP address', 'bulletinwp' );
+esc_html_e( 'Based on IP address', 'bulletin-announcements' );
 ?></span>
                 </label>
             </div>
@@ -229,7 +229,7 @@ checked( $placement_by_user === 'geolocation' );
                 />
                 <span class="thumb"></span>
                 <span><?php 
-esc_html_e( 'Based on location', 'bulletinwp' );
+esc_html_e( 'Based on location', 'bulletin-announcements' );
 ?></span>
                 </label>
             </div>

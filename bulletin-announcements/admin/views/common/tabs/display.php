@@ -26,7 +26,7 @@ echo esc_url( $images_dir . '/tab-icon/message.svg' );
 
         <div class="tab-heading">
         <?php 
-esc_html_e( 'Display options', 'bulletinwp' );
+esc_html_e( 'Display options', 'bulletin-announcements' );
 ?>
         </div>
     </div>
@@ -41,7 +41,7 @@ echo esc_attr( ( $placement === 'top' ? 'block' : 'none' ) );
     >
 
         <div class="heading"><?php 
-esc_html_e( 'Header banner display', 'bulletinwp' );
+esc_html_e( 'Header banner display', 'bulletin-announcements' );
 ?></div>
 
         <hr class="my-4">
@@ -61,7 +61,7 @@ checked( $header_banner_style === 'above-header' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Above header', 'bulletinwp' );
+esc_html_e( 'Above header', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -80,7 +80,7 @@ checked( $header_banner_style === 'below-header' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Below header', 'bulletinwp' );
+esc_html_e( 'Below header', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -97,7 +97,7 @@ echo esc_attr( ( $placement === 'top' ? 'block' : 'none' ) );
     >
 
       <div class="heading mb-2"><?php 
-esc_html_e( 'Header banner scroll type', 'bulletinwp' );
+esc_html_e( 'Header banner scroll type', 'bulletin-announcements' );
 ?></div>
 
       <div class="radio-group-wrapper flex">
@@ -115,7 +115,7 @@ checked( $header_banner_scroll === 'static' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Static', 'bulletinwp' );
+esc_html_e( 'Static', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -134,7 +134,7 @@ checked( $header_banner_scroll === 'fixed' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Sticky', 'bulletinwp' );
+esc_html_e( 'Sticky', 'bulletin-announcements' );
 ?></span>
           </label>
         </div>
@@ -152,10 +152,10 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-default-placement-note' );
 echo esc_attr( ( $placement !== 'corner' ? 'block' : 'none' ) );
 ?>">
         <span class="heading mr-2"><?php 
-esc_html_e( 'Content max-width', 'bulletinwp' );
+esc_html_e( 'Content max-width', 'bulletin-announcements' );
 ?></span>
         <span class="text-xs"><?php 
-esc_html_e( '(in px, leave blank for 100% width)', 'bulletinwp' );
+esc_html_e( '(in px, leave blank for 100% width)', 'bulletin-announcements' );
 ?></span>
         </div>
 
@@ -180,7 +180,7 @@ echo esc_attr( $content_max_width );
 
     <div class="mt-8">
         <div class="heading mb-2"><?php 
-esc_html_e( 'Text alignment', 'bulletinwp' );
+esc_html_e( 'Text alignment', 'bulletin-announcements' );
 ?></div>
 
         <hr class="my-4">
@@ -200,7 +200,7 @@ checked( $text_alignment === 'center' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Center', 'bulletinwp' );
+esc_html_e( 'Center', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -219,7 +219,7 @@ checked( $text_alignment === 'left' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Left', 'bulletinwp' );
+esc_html_e( 'Left', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>
@@ -238,7 +238,7 @@ checked( $text_alignment === 'right' );
             />
             <span class="thumb"></span>
             <span><?php 
-esc_html_e( 'Right', 'bulletinwp' );
+esc_html_e( 'Right', 'bulletin-announcements' );
 ?></span>
             </label>
         </div>

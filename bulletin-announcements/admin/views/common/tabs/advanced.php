@@ -22,7 +22,7 @@ echo esc_url( $images_dir . '/tab-icon/message.svg' );
 
         <div class="tab-heading">
         <?php 
-esc_html_e( 'Advanced', 'bulletinwp' );
+esc_html_e( 'Advanced', 'bulletin-announcements' );
 ?>
         </div>
     </div>
@@ -32,7 +32,7 @@ echo esc_attr( BULLETINWP_PLUGIN_SLUG . '-additional-css-element' );
 ?>">
         <div class="heading flex items-center">
             <?php 
-esc_html_e( 'Additional CSS to render with this bulletin', 'bulletinwp' );
+esc_html_e( 'Additional CSS to render with this bulletin', 'bulletin-announcements' );
 ?>
 
             <?php 
