@@ -4,7 +4,7 @@ Tags: announcement bar, notification bar, top bar, sticky banner, countdown
 Requires at least: 5.0
 Requires PHP: 7.2
 Tested up to: 7.1
-Stable tag: 3.19.0
+Stable tag: 3.19.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -187,6 +187,12 @@ You can get access to more features and priority support by <a href="https://roc
 The settings screen shows one small news card (a release note or an offer for our own plugins). Its text comes from a public file, https://rocksolidplugins.com/promo/notices.json, which the plugin reads at most twice a day while you are on its settings screens. The request sends the plugin name and version and nothing about your site or its users. The card can be dismissed. [Privacy policy](https://rocksolidplugins.com/privacy-policy/).
 
 == Changelog ==
+
+= 3.19.2 =
+* Fix: a line break in a message no longer shows as an empty line. A blank line now starts a new paragraph
+
+= 3.19.1 =
+* Fix (Pro): multiple messages set to "Cycle through" no longer show an empty bar when another plugin (such as Elementor) loads a newer version of the Swiper slider, or on bulletins first created in the free version
 
 = 3.19.0 =
 * Settings page: a small news card in the sidebar for release notes and offers. It can be dismissed and reads one public file from rocksolidplugins.com (see the FAQ)

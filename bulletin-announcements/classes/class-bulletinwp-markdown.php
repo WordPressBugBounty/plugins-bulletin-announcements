@@ -51,8 +51,8 @@ class BULLETINWP_Markdown {
       require_once BULLETINWP_PLUGIN_PATH . 'core/third-party/parsedown/Parsedown.php';
     }
 
-    // Same input the browser renderer used to get: sanitized, newlines as <br />.
-    $input = wp_kses_post( nl2br( $text ) );
+    // No nl2br() here: setBreaksEnabled() already turns newlines into <br />, so both would double them.
+    $input = wp_kses_post( $text );
 
     $parsedown = new BULLETINWP_Parsedown();
     $parsedown->setBreaksEnabled( true );
