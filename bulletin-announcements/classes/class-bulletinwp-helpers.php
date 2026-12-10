@@ -154,7 +154,7 @@ class BULLETINWP_Helpers {
      *
      */
     public function maybe_in_preview_mode() {
-        if ( is_user_logged_in() && !empty( $_GET['bulletin'] ) && !empty( $_GET['preview-mode'] ) && sanitize_text_field( $_GET['preview-mode'] ) === 'true' ) {
+        if ( $this->check_page_access_permission() && !empty( $_GET['bulletin'] ) && !empty( $_GET['preview-mode'] ) && sanitize_text_field( $_GET['preview-mode'] ) === 'true' ) {
             $bulletin_id = sanitize_text_field( $_GET['bulletin'] );
             return BULLETINWP::instance()->sql->maybe_get_bulletin( $bulletin_id );
         }

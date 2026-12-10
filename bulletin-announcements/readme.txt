@@ -3,8 +3,8 @@ Contributors: mikewire_rocksolid, freemius
 Tags: announcement bar, notification bar, top bar, sticky banner, countdown
 Requires at least: 5.0
 Requires PHP: 7.2
-Tested up to: 7.1
-Stable tag: 3.19.2
+Tested up to: 7.2
+Stable tag: 3.19.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -187,6 +187,10 @@ You can get access to more features and priority support by <a href="https://roc
 The settings screen shows one small news card (a release note or an offer for our own plugins). Its text comes from a public file, https://rocksolidplugins.com/promo/notices.json, which the plugin reads at most twice a day while you are on its settings screens. The request sends the plugin name and version and nothing about your site or its users. The card can be dismissed. [Privacy policy](https://rocksolidplugins.com/privacy-policy/).
 
 == Changelog ==
+
+= 3.19.3 =
+* Security: only users who can manage bulletins can load bulletin data in the Customizer or preview a bulletin that is not active. Before, any logged-in user could read inactive bulletins. Thanks to kta1kri for reporting it
+* Tested up to WordPress 7.2
 
 = 3.19.2 =
 * Fix: a line break in a message no longer shows as an empty line. A blank line now starts a new paragraph

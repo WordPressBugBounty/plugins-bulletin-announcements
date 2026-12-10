@@ -30,6 +30,7 @@ class BULLETINWP_Customizer {
         );
         wp_localize_script( "{$plugin_slug}-customizer-controls-scripts", 'BULLETINWP_CUSTOMIZER_CONTROLS', [
             'ajaxUrl'    => admin_url( 'admin-ajax.php' ),
+            'ajaxNonce'  => wp_create_nonce( 'bulletinwp_customizer_nonce' ),
             'pluginSlug' => $plugin_slug,
             'isPremium'  => bulletinwp_fs()->is__premium_only(),
         ] );
@@ -221,6 +222,10 @@ class BULLETINWP_Customizer {
      *
      */
     public function get_bulletin_data() {
+        check_ajax_referer( 'bulletinwp_customizer_nonce', 'ajaxNonce' );
+        if ( !BULLETINWP::instance()->helpers->check_page_access_permission() ) {
+            wp_send_json_error();
+        }
         $plugin_slug = BULLETINWP_PLUGIN_SLUG;
         $bulletin_id = sanitize_text_field( $_POST['bulletinID'] );
         $data = [];
@@ -261,6 +266,9 @@ class BULLETINWP_Customizer {
      *
      */
     public function save_bulletin_data() {
+        if ( !BULLETINWP::instance()->helpers->check_page_access_permission() ) {
+            return;
+        }
         $plugin_slug = BULLETINWP_PLUGIN_SLUG;
         $bulletin_id = get_theme_mod( "{$plugin_slug}-general-section-bulletin-id" );
         if ( !empty( $bulletin_id ) ) {

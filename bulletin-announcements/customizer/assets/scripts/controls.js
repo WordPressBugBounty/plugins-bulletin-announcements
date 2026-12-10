@@ -126,6 +126,7 @@ jQuery(document).ready(function ($) {
 
         let data = {
           'action': constants.ACTION_GET_BULLETIN_DATA,
+          'ajaxNonce': window.BULLETINWP_CUSTOMIZER_CONTROLS['ajaxNonce'],
           'bulletinID': bulletinID,
         };
 
